@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico">
+<link rel="icon" type="image/png" href="/images/logo-200.png">
+<title>Монтаж и пусконаладка ленточного конвейера: допуски, обкатка и обслуживание</title>
+<meta name="description" content="Практическое руководство по монтажу и пусконаладке ленточного конвейера: последовательность сборки, допуски прямолинейности рамы, центровка привода и барабанов, установка роликоопор, натяжение ленты, обкатка без нагрузки, поэтапные нагрузочные испытания и график обслуживания.">
+<meta name="keywords" content="монтаж ленточного конвейера, пусконаладка ленточного конвейера, руководство по монтажу конвейера, последовательность монтажа конвейера, допуск прямолинейности рамы, регулировка схода ленты, обкатка конвейера, обкатка без нагрузки, нагрузочные испытания, центровка барабана, установка роликоопор, натяжение ленты, стыковка ленты, график обслуживания конвейера, смазка конвейера, Тяньи Машинери">
+<link rel="canonical" href="https://www.tianyimachine.com/ru/blog/belt-conveyor-installation-commissioning-manual.html">
+<link rel="alternate" hreflang="ru" href="https://www.tianyimachine.com/ru/blog/belt-conveyor-installation-commissioning-manual.html">
+<link rel="alternate" hreflang="en" href="https://www.tianyimachine.com/blog/belt-conveyor-installation-commissioning-manual.html">
+<link rel="alternate" hreflang="x-default" href="https://www.tianyimachine.com/blog/belt-conveyor-installation-commissioning-manual.html">
+
+<meta property="og:title" content="Монтаж и пусконаладка ленточного конвейера — Тяньи Машинери">
+<meta property="og:description" content="Заводская процедура монтажа и пусконаладки ленточного конвейера: порядок сборки, допуски, удерживающие ленту по центру, центровка привода и барабанов, ориентация роликоопор, натяжение, обкатка без нагрузки и под нагрузкой, обслуживание после сдачи.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.tianyimachine.com/ru/blog/belt-conveyor-installation-commissioning-manual.html">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Монтаж и пусконаладка ленточного конвейера: заводская процедура",
+  "description": "Практическое руководство по монтажу и пусконаладке ленточного конвейера: последовательность сборки, допуски прямолинейности рамы, центровка привода и барабанов, установка роликоопор, натяжение ленты, обкатка без нагрузки, поэтапные нагрузочные испытания и график обслуживания после сдачи.",
+  "image": "https://www.tianyimachine.com/images/blog/belt-conveyor-installation-commissioning-manual/main.jpg",
+  "datePublished": "2026-10-27",
+  "dateModified": "2026-10-27",
+  "author": { "@type": "Organization", "name": "Tianyi Machinery Engineering Team" },
+  "publisher": { "@type": "Organization", "name": "Hubei Tianyi Machinery Co., Ltd.", "logo": { "@type": "ImageObject", "url": "https://www.tianyimachine.com/images/logo-200.png" } },
+  "mainEntityOfPage": "https://www.tianyimachine.com/ru/blog/belt-conveyor-installation-commissioning-manual.html"
+}
+</script>
+
+<style>
+:root { --primary:#1a365d; --primary-light:#2c5282; --primary-dark:#0f2341; --accent:#dd6b20; --accent-hover:#c05621; --text:#1a202c; --text-muted:#4a5568; --text-light:#a0aec0; --bg:#ffffff; --bg-alt:#f7fafc; --border:#e2e8f0; --radius:8px; --shadow:0 4px 24px rgba(0,0,0,0.06); --transition:0.25s ease; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif; color:var(--text); background:var(--bg); line-height:1.7; font-size:15px; -webkit-font-smoothing:antialiased; }
+.container { max-width:1200px; margin:0 auto; padding:0 24px; }
+h1 { font-size:38px; font-weight:700; letter-spacing:-0.5px; }
+h2 { font-size:28px; font-weight:700; margin:40px 0 16px; }
+h3 { font-size:20px; font-weight:600; color:var(--primary); margin:24px 0 12px; }
+p { color:var(--text-muted); margin-bottom:16px; line-height:1.8; }
+
+.site-header { position:fixed; top:0; left:0; right:0; z-index:1000; background:rgba(255,255,255,0.96); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); }
+.header-inner { display:flex; align-items:center; justify-content:space-between; max-width:1200px; margin:0 auto; padding:14px 24px; }
+.logo { font-size:22px; font-weight:800; color:var(--primary); text-decoration:none; display:flex; align-items:center; gap:10px; }
+.logo span { font-size:11px; color:var(--text-light); display:block; font-weight:400; }
+.logo-img { height: 64px; width: auto; display: none; object-fit: contain; }
+.logo-img.loaded { display: block; }
+.logo-svg { display: block; }
+.logo-img.loaded ~ .logo-svg { display: none; }
+.logo-img.loaded ~ .logo-text { display: none; }
+.logo-text { display: flex; flex-direction: column; justify-content: center; line-height: 1.2; }
+.nav { display:flex; gap:0; list-style:none; }
+.nav>li { position:relative; }
+.nav>li>a { display:block; text-decoration:none; color:var(--text-muted); font-size:14px; font-weight:500; padding:20px 14px; border-bottom:2px solid transparent; transition:all var(--transition); white-space:nowrap; cursor:pointer; }
+.nav>li>a::after { content:''; display:inline-block; width:0; height:0; border-left:4px solid transparent; border-right:4px solid transparent; border-top:5px solid var(--text-muted); margin-left:6px; vertical-align:middle; transition:transform 0.2s ease; }
+.nav>li.no-sub>a::after { display:none; }
+.nav>li>a:hover { color:var(--primary); border-bottom-color:var(--accent); }
+.nav>li>a:hover::after { border-top-color:var(--primary); transform:rotate(180deg); }
+.dropdown-menu { position:absolute; top:100%; left:50%; transform:translateX(-50%) translateY(6px); min-width:200px; background:#fff; border:1px solid var(--border); border-radius:10px; box-shadow:0 10px 40px rgba(0,0,0,0.1); padding:8px 0; opacity:0; visibility:hidden; transition:all 0.2s ease; list-style:none; z-index:1001; }
+.nav>li:hover .dropdown-menu { opacity:1; visibility:visible; transform:translateX(-50%) translateY(0); }
+.dropdown-menu li a { display:block; padding:10px 20px; font-size:13px; color:var(--text-muted); text-decoration:none; white-space:nowrap; transition:all 0.15s ease; }
+.dropdown-menu li a:hover { background:var(--bg-alt); color:var(--primary); }
+.dropdown-menu li+li { border-top:1px solid var(--bg-alt); }
+.nav-toggle { display:none; background:none; border:none; font-size:24px; color:var(--primary); cursor:pointer; padding:4px; }
+.lang-switch { display:inline-flex; align-items:center; gap:4px; padding:8px 14px; border-radius:6px; background:var(--bg-alt); color:var(--primary); font-size:13px; font-weight:600; text-decoration:none; border:1px solid var(--border); }
+.lang-switch:hover { background:var(--primary); color:#fff; }
+
+.breadcrumb { padding:100px 0 18px; font-size:13px; color:var(--text-light); }
+.breadcrumb a { color:var(--accent); text-decoration:none; }
+
+.article-hero { background:linear-gradient(135deg,var(--primary-dark),var(--primary)); color:#fff; padding:140px 0 64px; }
+.article-hero .wrap { max-width:820px; margin:0 auto; }
+.article-hero .cat { display:inline-block; padding:5px 14px; border-radius:14px; background:rgba(255,255,255,0.15); font-size:12px; font-weight:600; margin-bottom:18px; letter-spacing:.5px; text-transform:uppercase; }
+.article-hero h1 { font-size:34px; line-height:1.28; margin-bottom:18px; }
+.article-meta { display:flex; gap:20px; flex-wrap:wrap; font-size:13px; color:rgba(255,255,255,0.78); }
+.article-meta span { display:inline-flex; align-items:center; gap:6px; }
+
+.article-body { max-width:820px; margin:0 auto; padding:48px 0 10px; }
+.article-body .lead { font-size:18px; color:var(--text); line-height:1.75; margin-bottom:26px; }
+.article-body h2 { font-size:26px; margin:44px 0 16px; padding-bottom:10px; border-bottom:3px solid var(--accent); display:inline-block; }
+.article-body h3 { font-size:20px; margin:30px 0 12px; }
+.article-body ul, .article-body ol { margin:0 0 20px 22px; color:var(--text-muted); }
+.article-body li { margin-bottom:10px; line-height:1.8; }
+.article-body strong { color:var(--text); }
+.article-body table { width:100%; border-collapse:collapse; margin:24px 0; font-size:14px; }
+.article-body th, .article-body td { border:1px solid var(--border); padding:12px 14px; text-align:left; }
+.article-body th { background:var(--bg-alt); font-weight:600; color:var(--primary); }
+.article-body td:first-child { font-weight:600; color:var(--primary); white-space:nowrap; }
+.callout { background:var(--bg-alt); border-left:4px solid var(--accent); padding:18px 22px; border-radius:0 10px 10px 0; margin:24px 0; }
+.callout strong { color:var(--primary); }
+.toc { background:var(--bg-alt); border:1px solid var(--border); border-radius:12px; padding:20px 24px; margin:28px 0; }
+.toc h4 { font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--text-light); margin-bottom:10px; }
+.toc a { display:block; color:var(--primary); text-decoration:none; padding:5px 0; font-size:14px; }
+.toc a:hover { color:var(--accent); }
+.figure { margin:28px 0; }
+.figure img { width:100%; border-radius:12px; border:1px solid var(--border); }
+.figure figcaption { font-size:13px; color:var(--text-light); text-align:center; margin-top:10px; }
+
+.cta-box { background:linear-gradient(135deg,var(--primary),var(--primary-light)); color:#fff; border-radius:14px; padding:40px; text-align:center; margin:46px 0; }
+.cta-box h2 { color:#fff; margin:0 0 12px; border:none; font-size:26px; }
+.cta-box p { color:rgba(255,255,255,0.85); margin-bottom:22px; }
+.cta-box .btn { background:#fff; color:var(--primary); }
+.btn { display:inline-flex; align-items:center; gap:8px; padding:14px 32px; border-radius:6px; font-size:15px; font-weight:600; text-decoration:none; cursor:pointer; border:none; transition:all var(--transition); }
+.btn-primary { background:var(--accent); color:#fff; }
+.btn-primary:hover { background:var(--accent-hover); transform:translateY(-1px); box-shadow:0 6px 20px rgba(221,107,32,0.25); }
+
+.related-posts { border-top:1px solid var(--border); margin-top:40px; padding-top:36px; }
+.related-posts h3 { margin-bottom:16px; }
+.related-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:18px; }
+.related-post { border:1px solid var(--border); border-radius:10px; padding:18px; text-decoration:none; display:block; transition:all .25s; background:#fff; }
+.related-post:hover { box-shadow:var(--shadow); transform:translateY(-2px); }
+.related-post h4 { color:var(--text); font-size:15px; margin-bottom:6px; }
+.related-post span { font-size:12px; color:var(--accent); font-weight:600; }
+
+.faq-list { margin:24px 0; }
+.faq-item { border:1px solid var(--border); border-radius:10px; padding:16px 20px; margin-bottom:12px; background:#fff; }
+.faq-item h4 { font-size:16px; color:var(--primary); margin-bottom:8px; }
+.faq-item p { margin:0; }
+
+.site-footer { background:var(--primary-dark); color:rgba(255,255,255,0.7); padding:32px 0; text-align:center; margin-top:80px; font-size:13px; }
+.site-footer a { color:rgba(255,255,255,0.8); text-decoration:none; }
+.footer-logo { height: 48px; width: auto; margin-bottom: 14px; object-fit: contain; }
+
+@media (max-width:768px) {
+  .article-hero h1 { font-size:26px; }
+  h1 { font-size:28px; }
+  .nav { display:none; }
+}
+@media (max-width:900px) {
+  .nav { display:none; flex-direction:column; position:absolute; top:100%; left:0; right:0; background:#fff; border-bottom:1px solid var(--border); box-shadow:0 8px 30px rgba(0,0,0,0.08); padding:0; }
+  .nav.open { display:flex; }
+  .nav>li>a { padding:14px 24px; border-bottom:1px solid var(--bg-alt); }
+  .dropdown-menu { position:static; transform:none; box-shadow:none; border:none; opacity:1; visibility:visible; display:none; padding-left:16px; background:var(--bg-alt); }
+  .nav>li:hover .dropdown-menu { display:none; }
+  .nav>li.open-sub .dropdown-menu { display:block; }
+  .nav-toggle { display:block; }
+}
+</style>
+
+<script>
+(function () {
+  var GA4_ID = "G-Z39HGKTTPV";
+  if (!GA4_ID) return;
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA4_ID;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", GA4_ID);
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Hubei Tianyi Machinery Co., Ltd.",
+  "legalName": "Hubei Tianyi Machinery Co., Ltd.",
+  "url": "https://www.tianyimachine.com/",
+  "logo": "https://www.tianyimachine.com/images/logo-200.png",
+  "description": "Professional manufacturer of bulk material handling equipment including belt conveyors, chain conveyors, bucket elevators, screw conveyors, apron conveyors and dust collectors.",
+  "foundingDate": "2007",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "No. 25, Wangcheng Road",
+    "addressLocality": "Yidu City, Yichang City",
+    "addressRegion": "Hubei Province",
+    "addressCountry": "CN"
+  },
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+86-13872451240",
+      "contactType": "sales",
+      "email": "kim@tianyi-machinery.com",
+      "availableLanguage": ["English", "Chinese"]
+    }
+  ],
+  "numberOfEmployees": "201-500"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://www.tianyimachine.com/ru/" },
+    { "@type": "ListItem", "position": 2, "name": "Блог", "item": "https://www.tianyimachine.com/ru/blog.html" },
+    { "@type": "ListItem", "position": 3, "name": "Монтаж и пусконаладка ленточного конвейера", "item": "https://www.tianyimachine.com/ru/blog/belt-conveyor-installation-commissioning-manual.html" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/ru/" class="logo">
+      <img src="../../images/logo-200.png" alt="Тяньи Машинери" class="logo-img" id="logoImg" onload="this.classList.add('loaded')" onerror="this.style.display='none';document.getElementById('logoSvg').style.display='block';">
+      <svg class="logo-svg" id="logoSvg" width="36" height="36" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="8" fill="#1a365d"/><path d="M8 20h24M20 8v24M12 14l16 12M12 26l16-12" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <span class="logo-text">Tianyi Machinery<span style="display:block;font-size:11px;font-weight:400;color:var(--text-light);">Stock: 832654</span></span>
+    </a>
+    <button class="nav-toggle" onclick="document.getElementById('mainNav').classList.toggle('open')">&#9776;</button>
+    <nav>
+      <ul class="nav" id="mainNav">
+        <li><a href="/ru/">О компании</a>
+          <ul class="dropdown-menu">
+            <li><a href="/ru/">Описание компании</a></li>
+            <li><a href="/ru/factory.html">Экскурсия по заводу</a></li>
+            <li><a href="/ru/certifications.html">Сертификаты и награды</a></li>
+          </ul>
+        </li>
+        <li><a href="/ru/#products">Продукция</a>
+          <ul class="dropdown-menu">
+            <li><a href="/ru/products/belt-conveyor.html">Ленточный конвейер</a></li>
+            <li><a href="/ru/products/chain-conveyor.html">Цепной конвейер</a></li>
+            <li><a href="/ru/products/bucket-elevator.html">Ковшовый элеватор</a></li>
+            <li><a href="/ru/products/screw-conveyor.html">Шнековый конвейер</a></li>
+            <li><a href="/ru/products/apron-conveyor.html">Пластинчатый конвейер</a></li>
+            <li><a href="/ru/products/dust-collector.html">Пылеуловитель</a></li>
+            <li><a href="/ru/products/feeding-equipment.html">Питатели</a></li>
+            <li><a href="/ru/products/crushing-equipment.html">Дробильное оборудование</a></li>
+            <li><a href="/ru/products/screening-equipment.html">Грохоты</a></li>
+            <li><a href="/ru/products/valves.html">Затворы и клапаны</a></li>
+            <li><a href="/ru/products/parts.html">Запасные части</a></li>
+          </ul>
+        </li>
+        <li><a href="/ru/projects.html">Проекты</a></li>
+        <li><a href="/ru/blog.html" style="color:var(--primary);border-bottom-color:var(--accent);">Блог</a>
+          <ul class="dropdown-menu">
+            <li><a href="/ru/blog.html" style="color:var(--accent);font-weight:600;">Все статьи</a></li>
+            <li><a href="/ru/blog.html#maintenance">Руководства по обслуживанию</a></li>
+            <li><a href="/ru/blog.html#news">Новости компании</a></li>
+            <li><a href="/ru/blog.html#insights">Отраслевые обзоры</a></li>
+          </ul>
+        </li>
+        <li class="no-sub"><a href="/ru/contact.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <a href="/blog/belt-conveyor-installation-commissioning-manual.html" class="lang-switch" title="Switch to English">EN</a>
+  </div>
+</header>
+
+<div class="breadcrumb" style="max-width:820px;margin:0 auto;">
+  <div class="container" style="padding:0 24px;">
+    <a href="/ru/">Главная</a> <span>&rsaquo;</span>
+    <a href="/ru/blog.html">Блог</a> <span>&rsaquo;</span>
+    <strong>Монтаж и пусконаладка ленточного конвейера</strong>
+  </div>
+</div>
+
+<section class="article-hero">
+  <div class="wrap container" style="padding:0 24px;">
+    <span class="cat">Техническое руководство</span>
+    <h1>Монтаж и пусконаладка ленточного конвейера: заводская процедура шаг за шагом</h1>
+    <div class="article-meta">
+      <span>&#128197; 27 октября 2026</span>
+      <span>&#8986; 18 мин чтения</span>
+      <span>&#9998; Инженерная команда Тяньи</span>
+    </div>
+  </div>
+</section>
+
+<article class="article-body container">
+  <p class="lead">Ленточные конвейеры редко выходят из строя из-за того, что металл оказался слишком тонким или двигатель слишком слабым. Они отказывают в первые недели потому, что рама была выставлена не по оси, роликоопора установлена задом наперёд, лента натянута на глаз или конвейер сдан после часа работы без нагрузки. Это руководство — процедура монтажа и пусконаладки, которую наши сервисные инженеры применяют на объекте; она составлена на основе заводской инструкции Тяньи по монтажу ленточных конвейеров. В ней рассматриваются подготовка, последовательность сборки, допуски, удерживающие ленту по центру, центровка привода и барабанов, ориентация роликоопор, натяжение, двухчасовая обкатка без нагрузки, поэтапные нагрузочные испытания и график обслуживания с первого дня. Если нужна краткая версия, начните с нашего <a href="belt-conveyor-installation-guide.html">руководства по монтажу ленточного конвейера</a>; эта статья — заводская детализация того же процесса.</p>
+
+  <div class="toc">
+    <h4>В этой статье</h4>
+    <a href="#why">1. Почему качество монтажа определяет работу конвейера</a>
+    <a href="#prepare">2. Перед монтажом: документы, приёмка и фундамент</a>
+    <a href="#sequence">3. Последовательность сборки: от осевой линии до стыковки ленты</a>
+    <a href="#tolerances">4. Точность рамы: допуски, предотвращающие сход ленты</a>
+    <a href="#drive">5. Монтаж привода и барабанов</a>
+    <a href="#idlers">6. Установка роликоопор: ориентация, высота и переходные зоны</a>
+    <a href="#takeup">7. Натяжные устройства и натяжение ленты</a>
+    <a href="#accessories">8. Комплектующие: очистители, борта, устройства защиты и ограждения</a>
+    <a href="#commissioning">9. Пусконаладка: обкатка без нагрузки и под нагрузкой</a>
+    <a href="#maintenance">10. Эксплуатация, осмотр и обслуживание после сдачи</a>
+    <a href="#faq">Частые вопросы</a>
+  </div>
+
+  <h2 id="why">1. Почему качество монтажа определяет работу конвейера</h2>
+  <p>Ленточный конвейер — это система, а не отдельная машина. Лента одновременно является несущей поверхностью и тяговым элементом, и она идёт по центру и на полной производительности только при одновременном выполнении четырёх условий: рама прямолинейна, барабаны перпендикулярны осевой линии, роликоопоры выставлены на нужную высоту и под нужным углом, а натяжение соответствует расчётному. Если хотя бы одно условие нарушено, лента это покажет — как правило, смещением в сторону.</p>
+  <p>Проблемы, которые проявляются в первые недели эксплуатации, в подавляющем большинстве являются монтажными, а не проектными:</p>
+  <ul>
+    <li><strong>Сход ленты:</strong> лента уходит в сторону, изнашивает кромки и просыпает материал.</li>
+    <li><strong>Просыпание в перегрузочных узлах:</strong> борта не уплотнены или течка разгружает материал не по центру.</li>
+    <li><strong>Преждевременный износ ленты и стыка:</strong> лента перетянута, зажата перекошенной роликоопорой или трётся о неправильно выставленный очиститель.</li>
+    <li><strong>Перегрузка двигателя и ложные отключения:</strong> привод борется с лентой, которую «рулит» конструкция.</li>
+    <li><strong>Шум и вибрация:</strong> ослабленные рамы, несоосные муфты, заклинившие роликоопоры.</li>
+  </ul>
+  <div class="callout"><strong>Первое правило пусконаладки:</strong> если лента сходит более чем на 5 % ширины, это ещё не проблема ленты. Это проблема центровки, натяжения или загрузки, и её нужно устранить до того, как конвейер начнут эксплуатировать под нагрузкой.</div>
+
+  <div class="figure">
+    <picture>
+      <source srcset="../../images/blog/belt-conveyor-installation-commissioning-manual/main.webp" type="image/webp">
+      <img src="../../images/blog/belt-conveyor-installation-commissioning-manual/main.jpg" alt="Головная станция ленточного конвейера во время пусконаладки: привод, барабан в ограждении и инженеры, проверяющие ход ленты" onerror="this.parentElement.innerHTML='<div style=\'aspect-ratio:16/7;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1a365d,#2c5282);color:#fff;font-weight:700;border-radius:12px;\'>Пусконаладка конвейера</div>'">
+    </picture>
+    <figcaption>Рис. 1. Головная станция ленточного конвейера во время пусконаладки: привод и редуктор слева, приводной барабан в ограждении, лента на несущих роликоопорах; бригада проверяет ход ленты и её состояние перед нагрузочными испытаниями.</figcaption>
+  </div>
+
+  <h2 id="prepare">2. Перед монтажом: документы, приёмка и фундамент</h2>
+  <p>Монтаж начинается до затяжки первого болта. В инструкции этап подготовки описан отдельно, потому что большая часть последующих переделок связана именно с пропущенными здесь операциями.</p>
+  <ul>
+    <li><strong>Сначала принять фундамент.</strong> Проверить размеры, отметки, плоскостность и расположение анкерных болтов по фундаментным чертежам и техническим требованиям проекта. Монтаж выполняется в соответствии с действующими нормами для оборудования непрерывного транспорта и требованиями проекта.</li>
+    <li><strong>Распаковать и сверить с упаковочным листом и сборочными чертежами.</strong> Пересчитать все узлы, проверить отсутствие транспортных повреждений; деформированные, треснувшие или недостающие детали отремонтировать или заменить до установки в конструкцию.</li>
+    <li><strong>Изучить инструкции на машину и на каждый покупной компонент.</strong> Двигатель, редуктор, тормоз, останов, гидромуфта, муфты и мотор-барабан имеют собственные требования к монтажу, регулировке и специальному инструменту. Предположение, что всё это «стандартное», — типичная причина неправильной затяжки подшипников и установки муфт без смазки.</li>
+    <li><strong>Проверить консервацию и свободное вращение.</strong> Прокрутить вращающиеся части вручную до монтажа. Если что-то не вращается свободно, это проблема сейчас, а не потом.</li>
+    <li><strong>Правильно хранить ленту и обкладку барабанов.</strong> Держать ленту вне прямого солнца, вдали от масла, тепла и острых кромок; не складывать так, чтобы в каркасе остался постоянный залом.</li>
+  </ul>
+  <div class="callout"><strong>Не начинайте монтаж, пока фундамент не принят и не разбита осевая линия.</strong> Конвейер, собранный от неверной оси, нельзя исправить последующей регулировкой роликоопор — ошибка заложена в конструкцию.</div>
+
+  <h2 id="sequence">3. Последовательность сборки: от осевой линии до стыковки ленты</h2>
+  <p>Порядок важен. Каждый шаг предполагает, что предыдущий выполнен и проверен; при нарушении порядка рамы оказываются напряжёнными, а лента — перекрученной.</p>
+  <ol>
+    <li><strong>Разбить осевую линию и отметить базовую отметку.</strong> Вынести положение головной, промежуточных и хвостовой секций от одной оси и задать единую отметку, от которой измеряется каждая секция.</li>
+    <li><strong>Установить раму: головная рама &rarr; промежуточные секции &rarr; хвостовая рама.</strong> Совместить и предварительно соединить секции болтами. Окончательно затягивать только после проверки прямолинейности и прямоугольности всей линии.</li>
+    <li><strong>Установить обратные роликоопоры, а также отклоняющий и хвостовой барабаны.</strong> Они задают нижнюю ветвь ленты и обратный путь.</li>
+    <li><strong>Уложить ленту на обратные (плоские) роликоопоры.</strong> На наклонном участке <strong>обязательно закрепить верхний конец ленты до её отпускания</strong>: незакреплённая лента на уклоне может скатиться, это серьёзная опасность.</li>
+    <li><strong>Установить несущие роликоопоры.</strong> Сразу проверять направление наклона и высоту — исправить это сейчас гораздо проще, чем после натяжения ленты.</li>
+    <li><strong>Установить натяжное устройство, приводной барабан и привод.</strong> Приводной барабан центровать по осевой линии до соединения с приводом.</li>
+    <li><strong>Завести ленту через головной и хвостовой барабаны.</strong> Проверить, что она не перекручена и правильно лежит в каждом желобе.</li>
+    <li><strong>Стыковать ленту.</strong> Независимо от способа — вулканизация или механический стык — проверить прямоугольность и совпадение осевых линий. Непрямоугольный стык будет «рулить» лентой всю её жизнь.</li>
+    <li><strong>Натянуть ленту натяжным устройством.</strong> Натягивать обе кромки равномерно и проверить ход на малой скорости до полного пуска.</li>
+    <li><strong>Установить очистители, останов, борта, направляющие течки, ограждения и кожухи.</strong> Это часть машины, а не необязательное дополнение; конвейер, сданный без них, не готов к работе.</li>
+  </ol>
+  <div class="callout"><strong>Окончательная затяжка — в конце.</strong> Выставить раму по уровню и в план, проверить диагонали, затем затянуть конструктивные болты в систематическом порядке. Затяжка «по ходу» фиксирует ошибки, которые потом дорого устранять.</div>
+
+  <h2 id="tolerances">4. Точность рамы: допуски, предотвращающие сход ленты</h2>
+  <p>Лента следует за конструкцией. Если рама «гуляет», «гуляет» и лента. Поэтому в инструкции прямолинейность рамы задана измеряемым допуском, а не понятием «на глаз».</p>
+  <h3>4.1 Прямолинейность осевой линии</h3>
+  <table>
+    <tr><th>Длина конвейера (м)</th><th>Допустимое отклонение осевой линии (мм)</th></tr>
+    <tr><td>&le; 100</td><td>10</td></tr>
+    <tr><td>&gt; 100 до 300</td><td>30</td></tr>
+    <tr><td>&gt; 300 до 500</td><td>50</td></tr>
+    <tr><td>&gt; 500 до 1 000</td><td>80</td></tr>
+    <tr><td>&gt; 1 000 до 2 000</td><td>150</td></tr>
+    <tr><td>&gt; 2 000</td><td>200</td></tr>
+  </table>
+  <p>Помимо таблицы действуют два дополнительных правила. На любом участке длиной 25 м отклонение осевой линии не должно превышать <strong>5 мм</strong>. На <strong>реверсивном конвейере</strong>, где лента может сходить в обе стороны, монтаж должен быть точнее: прямолинейность выдерживается в пределах <strong>двух третей</strong> указанных значений.</p>
+
+  <h3>4.2 Точность промежуточной рамы</h3>
+  <table>
+    <tr><th>Проверяемый параметр</th><th>Допуск (мм)</th></tr>
+    <tr><td>Шаг поперечных балок</td><td>2,0</td></tr>
+    <tr><td>Шаг продольных балок</td><td>2,0</td></tr>
+    <tr><td>Разность диагоналей отверстий продольных балок (x &minus; y)</td><td>2,0</td></tr>
+    <tr><td>Разность высот двух боковых продольных балок (e)</td><td>2,0</td></tr>
+    <tr><td>Разность высот в стыке продольной балки</td><td>1,0</td></tr>
+  </table>
+  <p>Осевую линию измеряют натянутой струной или лазером, отметки — уровнем или лазером, диагонали — рулеткой. Результаты записывают по секциям: рама, у которой каждый стык в допуске, но которая на 200 м накопила отклонение, всё равно выходит за допуск.</p>
+  <div class="callout"><strong>Реверсивный конвейер — самый сложный случай.</strong> Нереверсивный конвейер иногда удаётся «обучить» компенсировать небольшую ошибку рамы. Реверсивный не может: поправка, которая помогает в одном направлении, вредит в другом. Поэтому допуск уменьшается до двух третей.</div>
+
+  <h2 id="drive">5. Монтаж привода и барабанов</h2>
+  <p>Привод по возможности собирают на заводе и на объекте соединяют с приводным барабаном как готовый узел. Крупные и тяжёлые приводы, которые нельзя перевозить в сборе, отправляют по компонентам и собирают на месте по инструкциям на двигатель, редуктор, тормоз, останов, гидромуфту, муфты и мотор-барабан.</p>
+  <ul>
+    <li><strong>Проверить фундамент.</strong> Сверить положение, отметки и плоскостность с общим видом и фундаментными чертежами. При необходимости подливки она выполняется по требованиям проекта.</li>
+    <li><strong>Соблюдать порядок сборки.</strong> Сначала установить соединительные элементы на валы двигателя и редуктора, затем смонтировать редуктор, затем двигатель. Высоту каждой лапы регулировать металлическими прокладками — <strong>не более трёх прокладок в одной точке</strong>.</li>
+    <li><strong>Центровать муфту.</strong> Проверить угловое и параллельное смещение, а также зазор муфты по данным изготовителя. Муфта, которую удалось соединить болтами, не обязательно отцентрована.</li>
+    <li><strong>Проверить тормоз и останов.</strong> Подтвердить зазор между колодкой и тормозным диском и соответствие тормозного момента режиму. Убедиться, что останов свободен в направлении движения и блокируется в обратном.</li>
+    <li><strong>Задать заполнение гидромуфты.</strong> Рабочая среда (масло или вода) и её количество должны соответствовать передаваемой мощности. Этот же параметр позже используют для выравнивания токов между двигателями многоприводного конвейера.</li>
+  </ul>
+
+  <h3>5.1 Установка барабанов</h3>
+  <ul>
+    <li><strong>Смазать подшипники до монтажа.</strong> Корпуса подшипников заполняются литиевой смазкой примерно на <strong>две трети свободного объёма</strong>.</li>
+    <li><strong>Проверить направление обкладки.</strong> У барабана с шевронной резиновой обкладкой вершина рисунка должна быть направлена по ходу ленты. Рисунок направленный: при обратной установке он отводит воду и мелкие частицы не в ту сторону и способствует сходу ленты. На <strong>реверсивном конвейере применяется ромбическая обкладка</strong>, у которой нет направления.</li>
+    <li><strong>Защищать обкладку при подъёме.</strong> Не поднимать барабан стропом, опирающимся на резину; использовать вал или корпуса подшипников с траверсой.</li>
+    <li><strong>Регулировать положение барабана.</strong> Прокладками под корпусами подшипников и регулировочными винтами на раме вывести ось барабана перпендикулярно осевой линии конвейера в пределах допуска на центровку.</li>
+  </ul>
+  <div class="callout"><strong>Обкладка направленная, а подшипники — нет.</strong> Две самые частые ошибки при пусконаладке приводного барабана — перевёрнутая шевронная обкладка и переполненные корпуса подшипников. Обе незаметны при сдаче и дорого обходятся в эксплуатации.</div>
+
+  <h2 id="idlers">6. Установка роликоопор: ориентация, высота и переходные зоны</h2>
+  <p>Роликоопоры выполняют три функции: поддерживают ленту и груз, придают ленте желобчатую форму и — при правильном наклоне — помогают удерживать её по центру. Устанавливать их просто; устанавливать правильно — значит предотвратить большую часть сходов ленты.</p>
+  <table>
+    <tr><th>Тип роликоопоры</th><th>Где применяется</th><th>На что обратить внимание</th></tr>
+    <tr><td>Желобчатые, 30&deg; / 35&deg; / 45&deg;</td><td>Несущая ветвь, нормальная работа</td><td>Правильный угол желоба для ленты и материала; контакт всех трёх роликов</td></tr>
+    <tr><td>Желобчатые с наклоном вперёд</td><td>Несущая ветвь, где нужна помощь в центровке</td><td>Боковые ролики наклонены <strong>на 1,5&deg; по ходу ленты</strong></td></tr>
+    <tr><td>Переходные, 10&deg; / 20&deg; / 30&deg;</td><td>Между головным или хвостовым барабаном и первой полноценной желобчатой группой</td><td>Постепенное раскрытие ленты; снижение кромочного натяжения и просыпания</td></tr>
+    <tr><td>Амортизирующие (с резиновыми кольцами)</td><td>Под загрузочной течкой</td><td>Гасят удар падающего материала и защищают каркас ленты</td></tr>
+    <tr><td>Центрирующие</td><td>Несущая и обратная ветвь, длинные линии</td><td>Правильная ориентация; эффект центрирования работает только в одну сторону</td></tr>
+    <tr><td>Обратные: плоские, V-образные, V-образные с наклоном, спиральные</td><td>Обратная ветвь</td><td>V-образные и наклонные должны быть направлены по ходу обратной ветви</td></tr>
+  </table>
+  <ul>
+    <li><strong>Наклон вперёд должен совпадать с ходом ленты.</strong> Это относится и к несущей, и к обратной ветви. Роликоопора, наклонённая в другую сторону, уводит ленту с оси вместо центрирования, и никакая регулировка в других местах это полностью не компенсирует.</li>
+    <li><strong>Каждый ролик должен вращаться свободно.</strong> Прокрутить каждый вручную. Заклинившая роликоопора вызовет местный износ ленты и в запылённом производстве может стать источником возгорания.</li>
+    <li><strong>Допуск по высоте.</strong> За исключением центрирующих и переходных роликоопор, верхние образующие роликов должны лежать в одной плоскости или на общей дуге на выпуклых и вогнутых участках. Разность высот любых трёх соседних групп роликоопор — не более <strong>2 мм</strong>, на любых <strong>100 м</strong> — не более <strong>5 мм</strong>. Симметричность осевых линий роликоопор — <strong>3 мм</strong>.</li>
+    <li><strong>Переходные зоны обязательны.</strong> Они постепенно раскрывают ленту из желоба в плоскость, снижая кромочное натяжение и предотвращая просыпание при раскрытии.</li>
+    <li><strong>Амортизирующие роликоопоры ставятся под точкой загрузки.</strong> Они поглощают энергию падающего материала и являются самым дешёвым способом продлить срок службы ленты в перегрузочном узле.</li>
+  </ul>
+
+  <div class="figure">
+    <picture>
+      <source srcset="../../images/blog/belt-conveyor-installation-commissioning-manual/incline.webp" type="image/webp">
+      <img src="../../images/blog/belt-conveyor-installation-commissioning-manual/incline.jpg" alt="Наклонный ленточный конвейер в стальной галерее с жёлтым ограждением и роликоопорами вдоль несущей ветви" onerror="this.parentElement.innerHTML='<div style=\'aspect-ratio:4/7;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1a365d,#2c5282);color:#fff;font-weight:700;border-radius:12px;\'>Наклонный конвейер</div>'">
+    </picture>
+    <figcaption>Рис. 2. Наклонный ленточный конвейер в стальной галерее с пешеходным трапом вдоль линии. На уклоне наклон роликоопор, натяжение ленты и ход натяжного устройства должны быть согласованы, иначе под нагрузкой лента уйдёт в низкую сторону.</figcaption>
+  </div>
+
+  <h2 id="takeup">7. Натяжные устройства и натяжение ленты</h2>
+  <p>Натяжное устройство решает две задачи: создаёт натяжение, необходимое приводу для передачи мощности без проскальзывания, и компенсирует удлинение ленты в процессе эксплуатации. Тип выбирается по длине, мощности и режиму конвейера.</p>
+  <table>
+    <tr><th>Тип натяжного устройства</th><th>Типичное применение</th><th>Диапазон натяжения</th><th>Ход</th></tr>
+    <tr><td>Винтовое</td><td>Короткие конвейеры малой мощности</td><td>9&ndash;37 кН в зависимости от ширины ленты</td><td>Задаётся винтом; ограничен</td></tr>
+    <tr><td>Грузовое</td><td>Общее применение; автоматически компенсирует удлинение ленты</td><td>8&ndash;63 кН</td><td>Переменный</td></tr>
+    <tr><td>Грузовое тележечное или башенное</td><td>Длинные наклонные конвейеры большой мощности</td><td>8&ndash;63 кН</td><td>3 / 4 / 5 м (башенное)</td></tr>
+    <tr><td>Фиксированное лебёдочное</td><td>Большая длина, высокая производительность и натяжение</td><td>30&ndash;150 кН (шестиветвевая полиспастная система)</td><td>До 17 м</td></tr>
+  </table>
+  <ul>
+    <li><strong>Натягивать обе кромки равномерно.</strong> Лента, натянутая сильнее с одной стороны, сразу уйдёт с оси.</li>
+    <li><strong>Натягивать по расчёту, а не на ощупь.</strong> Лента не должна проскальзывать на приводном барабане при пуске под полной нагрузкой, и при этом должна сохранять достаточный запас провисания в нижней точке, чтобы натяжное устройство компенсировало удлинение.</li>
+    <li><strong>Проверить повторно после первых часов работы.</strong> Новая лента садится и вытягивается; натяжение, выставленное при монтаже, редко остаётся правильным после первых суток.</li>
+    <li><strong>Оградить зону груза.</strong> На грузовом или лебёдочном натяжном устройстве установить концевые выключатели и защитные ограждения в пределах полного хода груза, как требует инструкция.</li>
+  </ul>
+  <div class="callout"><strong>Недостаточное натяжение вызывает проскальзывание, нагрев и повреждение кромок. Чрезмерное натяжение перегружает подшипники, растягивает ленту и сокращает срок службы стыка.</strong> Выставьте расчётное значение и проверьте его под полной нагрузкой — не на пустой ленте.</div>
+
+  <h2 id="accessories">8. Комплектующие: очистители, борта, устройства защиты и ограждения</h2>
+  <p>Именно комплектующие превращают движущуюся ленту в производственную машину. И именно их чаще всего оставляют «на потом» — а их отсутствие даёт больше всего просыпания, пыли и травм.</p>
+  <ul>
+    <li><strong>Очистители ленты.</strong> Основной скребок на головном барабане снимает основную массу налипшего материала; вторичный очиститель или вращающаяся щётка удаляет плёнку. На обратной ветви H-образный или плужковый очиститель поддерживает чистоту ленты и обратных роликоопор. Скребки выставляются на лёгкий равномерный контакт — достаточный для очистки, но не прорезающий ленту.</li>
+    <li><strong>Борта и направляющие течки.</strong> Загрузочная зона уплотняется резиновыми бортами по всей длине, под ней устанавливаются амортизирующие брусья или роликоопоры. Уплотнение удерживает просыпание и пыль и при этом не должно зажимать ленту.</li>
+    <li><strong>Устройства защиты.</strong> Установить и проверить тросовый аварийный останов, выключатель схода ленты, датчик разрыва ленты и датчик проскальзывания или скорости. Устройство защиты, которое не проверено, не является устройством защиты.</li>
+    <li><strong>Ограждения и перила.</strong> Оградить зоны защемления головного и хвостового барабанов, муфты привода, зону груза грузового натяжного устройства и все края площадок. Доступ к аварийным остановам должен оставаться свободным.</li>
+    <li><strong>Разгрузочные устройства.</strong> Если конвейер подаёт материал в несколько точек, установить плужковые сбрасыватели или распределительные течки и проверить, что каждый полностью снимает материал с ленты и герметично закрывается.</li>
+  </ul>
+
+  <h2 id="commissioning">9. Пусконаладка: обкатка без нагрузки и под нагрузкой</h2>
+  <p>Пусконаладка выполняется в два этапа, и первый этап не является необязательным. Конвейер не менее двух часов работает пустым, регулируется и только затем загружается — поэтапно.</p>
+
+  <h3>9.1 Проверки перед первым пуском</h3>
+  <ul>
+    <li>Марка и количество смазки во всех точках согласно требованиям.</li>
+    <li>Рабочая среда гидромуфты (масло или вода) и её количество соответствуют передаваемой мощности.</li>
+    <li>Зазор между колодкой и тормозным диском, тормозной момент соответствуют режиму.</li>
+    <li>Направление вращения входного вала редуктора и направление останова правильные.</li>
+    <li>Все элементы передачи прокручиваются вручную свободно, без заеданий.</li>
+    <li>Фундаментные и рамные болты затянуты, монтажные сварные швы выполнены, электрические сигналы, управление, защита и изоляция проверены по электрической документации.</li>
+    <li><strong>Кратковременным пуском проверить направление вращения двигателя.</strong> При наличии гидромуфты на время проверки её не заполнять; без гидромуфты — сначала отсоединить быстроходную муфту.</li>
+  </ul>
+
+  <h3>9.2 Обкатка без нагрузки: не менее двух часов</h3>
+  <p>Запустить конвейер пустым и наблюдать за ним. В инструкции перечислено, что проверять, и каждый пункт требует однозначного ответа:</p>
+  <ul>
+    <li>Нет ли трения — особенно трения о ленту?</li>
+    <li>Идёт ли лента в пределах 5 % ширины? Если нет — отрегулировать до продолжения.</li>
+    <li>Нет ли постороннего шума или вибрации где-либо на линии?</li>
+    <li>Нет ли утечек в редукторе, гидромуфте и других смазываемых точках?</li>
+    <li>Температура масла и подшипников растёт нормально или аномально?</li>
+    <li>Срабатывают ли тормоз, концевые выключатели и устройства защиты быстро и надёжно?</li>
+    <li>Контактируют ли скребки очистителей с лентой равномерно?</li>
+    <li>Перемещается ли натяжное устройство свободно, без заклинивания?</li>
+    <li>Не ослабли ли фундаментные и рамные болты?</li>
+  </ul>
+
+  <h3>9.3 Нагрузочная обкатка: 20 % &rarr; 50 % &rarr; 80 % &rarr; 100 %</h3>
+  <p>Загружать конвейер поэтапно, с непрерывной работой не менее двух часов на каждом этапе. Начать примерно с 20 % номинальной нагрузки, затем 50 %, 80 % и 100 %. Если этого требует технологический процесс, добавить испытание пуска и работы под нагрузкой 110&ndash;125 % от номинала. Постепенная загрузка позволяет выявить неисправность при контролируемой нагрузке, где её можно устранить, а не на полном производстве, где она превращается в повреждение.</p>
+  <table>
+    <tr><th>Признак</th><th>Вероятная причина</th><th>Действие</th></tr>
+    <tr><td>Лента проскальзывает на приводном барабане при пуске</td><td>Недостаточное натяжение; мокрая или загрязнённая обкладка</td><td>Постепенно увеличить натяжение; очистить и просушить обкладку</td></tr>
+    <tr><td>Материал лежит на ленте не по центру</td><td>Течка разгружает в одну сторону</td><td>Отрегулировать отбойный щиток в течке</td></tr>
+    <tr><td>Лента сходит более чем на 5 % ширины</td><td>Перекос роликоопор или барабанов; смещённая загрузка; слабое натяжение; непрямая лента или стык</td><td>Центровать загрузку; регулировать несущие и обратные роликоопоры и головной с хвостовым барабаны; увеличить натяжение; проверить прямолинейность ленты и стыка и при необходимости перестыковать</td></tr>
+    <tr><td>Роликоопора не вращается</td><td>Заклинивший подшипник или повреждённый ролик</td><td>Освободить или заменить роликоопору</td></tr>
+    <tr><td>Посторонний шум или нагрев привода</td><td>Несоосность муфты; низкий уровень масла; неверное заполнение гидромуфты</td><td>Повторно центровать муфту; проверить уровень масла; задать заполнение гидромуфты</td></tr>
+    <tr><td>Налипание и просыпание на головном барабане</td><td>Очиститель плохо выставлен или изношен; борт не уплотнён</td><td>Отрегулировать или заменить скребки; повторно уплотнить борта</td></tr>
+    <tr><td>Неравные токи двигателей многоприводного конвейера</td><td>Неравное заполнение гидромуфт</td><td>Выровнять заполнение до совпадения токов</td></tr>
+  </table>
+  <p>При работе под нагрузкой также измеряют скорость ленты, производительность, время пуска и остановки, ток двигателя при номинальной нагрузке. На многоприводном конвейере ток — простейший показатель того, делят ли двигатели нагрузку; если нет, их балансируют заполнением гидромуфт.</p>
+  <div class="callout"><strong>Загружайте поэтапно, а не сразу на 100 %.</strong> Конвейер, загруженный полностью при первом пуске, скрывает неисправности до тех пор, пока они не станут дорогими. Поэтапная обкатка находит их уже на 20 %.</div>
+
+  <h2 id="maintenance">10. Эксплуатация, осмотр и обслуживание после сдачи</h2>
+  <p>В инструкции прямо сказано: срок службы ленточного конвейера зависит от эксплуатации и обслуживания не меньше, чем от самого оборудования. Сдача объекта — это начало режима обслуживания, а не конец проекта.</p>
+
+  <h3>10.1 Правила эксплуатации</h3>
+  <ul>
+    <li>Не использовать конвейер для задач, выходящих за пределы проекта.</li>
+    <li>Не допускать работы с перегрузкой.</li>
+    <li>Содержать все сигнализаторы и устройства защиты в рабочем состоянии.</li>
+    <li>Держать свободным подход к каждому аварийному останову и регулярно проверять выключатели.</li>
+    <li>Обеспечить достаточное освещение в каждом перегрузочном узле.</li>
+    <li>Ограждать зоны защемления и пространство под грузовым натяжным устройством.</li>
+    <li>Регулировать привод и устройства защиты имеет право только обученный персонал.</li>
+    <li><strong>Никогда не очищать, не смазывать и не заменять детали на работающем конвейере.</strong></li>
+    <li>Никогда не отключать устройство защиты ради продолжения работы линии.</li>
+  </ul>
+
+  <h3>10.2 Осмотр оператором</h3>
+  <p>Во время работы оператор обходит линию и контролирует то, что отказывает первым: температуру и шум двигателя; действие тормоза и контакт тормозного диска; уровень масла и шум редуктора; ход и повреждения ленты; температуру и шум подшипников; состояние каждого перегрузочного узла; забивание течек; состояние барабанов, роликоопор, очистителей и натяжного устройства; чистоту у головной, хвостовой и приводной рам; состояние электрического управления. Отклонения записывать, при аварийной ситуации немедленно останавливать конвейер.</p>
+
+  <h3>10.3 Периодичность обслуживания</h3>
+  <p>Помимо ежедневного осмотра, текущее обслуживание обычно выполняется ежемесячно, а капитальный ремонт — каждые шесть–двенадцать месяцев; сроки корректируются под площадку и режим работы.</p>
+  <table>
+    <tr><th>Обслуживание</th><th>Типовой объём</th></tr>
+    <tr><td>Текущее (ежемесячно)</td><td>Проверка и ремонт износа ленты; пополнение или замена масла редуктора; износ тормозных колодок и диска; износ и ремонт обкладки барабанов; осмотр сварных швов барабанов; замена смазки подшипников барабанов; замена изношенных скребков очистителей, роликоопор и резиновых колец; проверка хода натяжного устройства и устройств защиты</td></tr>
+    <tr><td>Капитальный (6&ndash;12 месяцев)</td><td>Разборка, очистка и замена изношенных деталей редуктора; перевулканизация обкладки барабанов; проверка трещин обечайки барабана и замена при необходимости; осмотр корпусов и подшипников; проверка деформаций рам и сварных швов; ремонт или замена ленты; замена футеровки течек; замена скребков очистителей; ревизия электрики и устройств защиты</td></tr>
+  </table>
+
+  <h3>10.4 График смазки</h3>
+  <table>
+    <tr><th>Точка</th><th>Смазка</th><th>Пополнение</th><th>Замена</th></tr>
+    <tr><td>Подшипники барабанов</td><td>Литиевая смазка ZL-2</td><td>Каждые полмесяца</td><td>При пополнении вытеснять старую смазку</td></tr>
+    <tr><td>Блоки полиспастов</td><td>Литиевая смазка ZL-2</td><td>Ежеквартально</td><td>Вытеснять старую смазку</td></tr>
+    <tr><td>Подшипники натяжной лебёдки</td><td>Литиевая смазка ZL-2</td><td>Ежеквартально</td><td>Вытеснять старую смазку</td></tr>
+    <tr><td>Ручьи блоков и канат</td><td>Литиевая смазка ZL-2</td><td>Ежеквартально</td><td>&mdash;</td></tr>
+    <tr><td>Подшипники натяжной тележки</td><td>Литиевая смазка ZL-2</td><td>Ежеквартально</td><td>&mdash;</td></tr>
+    <tr><td>Электрогидравлический тормоз</td><td>Трансформаторное масло DB-25</td><td>&mdash;</td><td>Каждые 6 месяцев</td></tr>
+    <tr><td>Оси шарниров</td><td>Машинное масло HB-30</td><td>Еженедельно, капельно</td><td>&mdash;</td></tr>
+    <tr><td>Редуктор</td><td>Индустриальное масло N220 или N320</td><td>&mdash;</td><td>Каждые 6 месяцев</td></tr>
+    <tr><td>Подшипники двигателя</td><td>Литиевая смазка ZL-2</td><td>&mdash;</td><td>Каждые 12 месяцев</td></tr>
+    <tr><td>Гидромуфта</td><td>Турбинное масло № 20</td><td>Ежеквартально</td><td>Каждые 12 месяцев</td></tr>
+  </table>
+
+  <h3>10.5 Проверка зажимных втулок</h3>
+  <p>На приводных и отклоняющих барабанах с зажимными втулками проверять момент затяжки каждого винта после первых <strong>500 часов</strong> работы, затем каждые <strong>5 000 часов</strong>. Ослабшая втулка повреждает вал и ступицу барабана, и ремонт обходится гораздо дороже проверки.</p>
+
+  <h3>10.6 Справочник подшипников барабанов</h3>
+  <table>
+    <tr><th>Диаметр барабана D (мм)</th><th>Диаметр вала d (мм)</th><th>Сферический роликоподшипник</th></tr>
+    <tr><td>500</td><td>60 / 80 / 100 / 120 / 140</td><td>53512 / 53516 / 53520 / 53524 / 53528</td></tr>
+    <tr><td>630</td><td>80 / 100 / 120 / 140 / 160</td><td>53516 / 53520 / 53524 / 53528 / 53532</td></tr>
+    <tr><td>800</td><td>120 / 140 / 160 / 180 / 200</td><td>53524 / 53528 / 53532 / 53536 / 53540</td></tr>
+    <tr><td>1 000</td><td>120 / 140 / 160 / 180 / 200 / 220 / 240 / 260</td><td>53524 / 53528 / 53532 / 53536 / 53540 / 53544 / 53548 / 3053752</td></tr>
+  </table>
+  <div class="callout"><strong>Первые 500 часов дают больше всего информации.</strong> Повторно проверьте натяжение и ход ленты, проверьте винты зажимных втулок и запишите базовые температуры и токи двигателей. Именно этот базовый уровень делает любое последующее отклонение очевидным.</div>
+
+  <section id="faq">
+    <h2>Частые вопросы</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h4>Какие допуски наиболее важны при монтаже ленточного конвейера?</h4>
+        <p>Прямолинейность осевой линии рамы, перпендикулярность барабанов и высота роликоопор — три параметра, которые определяют, будет ли лента идти по центру. Отклонение осевой линии должно быть в пределах 10 мм для конвейера длиной до 100 м и 200 мм при 2 000 м, но не более 5 мм на любом участке длиной 25 м; для реверсивного конвейера эти значения уменьшаются на две трети. Разница по высоте между соседними группами роликоопор не должна превышать 2 мм, а на любых 100 м — 5 мм.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Сколько времени конвейер должен работать без нагрузки перед загрузкой?</h4>
+        <p>Не менее двух часов. Во время обкатки без нагрузки проверяют отсутствие трения, сход ленты более 5 % ширины, посторонний шум и вибрацию, утечки масла, недопустимый нагрев, работу тормоза, концевых выключателей и устройств защиты, равномерный контакт скребков очистителя, свободный ход натяжного устройства и затяжку фундаментных и рамных болтов.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Как загружать ленточный конвейер при пусконаладке?</h4>
+        <p>Поэтапно: примерно 20 %, 50 %, 80 % и 100 % номинальной нагрузки, с непрерывной работой не менее двух часов на каждом этапе. Если этого требует технологический процесс, добавляют испытание пуска и работы под нагрузкой 110–125 % от номинала. Постепенная загрузка позволяет выявить неисправность при контролируемой нагрузке, где её можно устранить, а не на полном производстве, где она приводит к повреждениям.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Что делать, если во время нагрузочной обкатки лента сходит с оси?</h4>
+        <p>Сначала проверяют центровку материала на ленте и регулируют отбойные щитки в загрузочной воронке. Затем регулируют несущие и обратные роликоопоры, а также положение приводного и концевого барабанов в соответствии с направлением схода. Если натяжение недостаточное, его увеличивают. Если эти меры не помогают, проверяют прямолинейность ленты и осевых линий стыков и при необходимости выполняют повторную стыковку.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Как часто обслуживают ленточный конвейер?</h4>
+        <p>Помимо ежедневного осмотра, текущее обслуживание обычно выполняют ежемесячно, а капитальный ремонт — каждые шесть–двенадцать месяцев, корректируя сроки под условия площадки и режим работы. Подшипники барабанов смазывают примерно два раза в месяц, масло в редукторе меняют каждые шесть месяцев, масло в гидромуфте пополняют ежеквартально, а затяжку винтов зажимных втулок проверяют после первых 500 часов, затем каждые 5 000 часов.</p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Какие допуски наиболее важны при монтаже ленточного конвейера?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Прямолинейность осевой линии рамы, перпендикулярность барабанов и высота роликоопор — три параметра, которые определяют, будет ли лента идти по центру. Отклонение осевой линии должно быть в пределах 10 мм для конвейера длиной до 100 м и 200 мм при 2 000 м, но не более 5 мм на любом участке длиной 25 м; для реверсивного конвейера эти значения уменьшаются на две трети. Разница по высоте между соседними группами роликоопор не должна превышать 2 мм, а на любых 100 м — 5 мм." }
+      },
+      {
+        "@type": "Question",
+        "name": "Сколько времени конвейер должен работать без нагрузки перед загрузкой?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Не менее двух часов. Во время обкатки без нагрузки проверяют отсутствие трения, сход ленты более 5 % ширины, посторонний шум и вибрацию, утечки масла, недопустимый нагрев, работу тормоза, концевых выключателей и устройств защиты, равномерный контакт скребков очистителя, свободный ход натяжного устройства и затяжку фундаментных и рамных болтов." }
+      },
+      {
+        "@type": "Question",
+        "name": "Как загружать ленточный конвейер при пусконаладке?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Поэтапно: примерно 20 %, 50 %, 80 % и 100 % номинальной нагрузки, с непрерывной работой не менее двух часов на каждом этапе. Если этого требует технологический процесс, добавляют испытание пуска и работы под нагрузкой 110–125 % от номинала. Постепенная загрузка позволяет выявить неисправность при контролируемой нагрузке, где её можно устранить, а не на полном производстве, где она приводит к повреждениям." }
+      },
+      {
+        "@type": "Question",
+        "name": "Что делать, если во время нагрузочной обкатки лента сходит с оси?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Сначала проверяют центровку материала на ленте и регулируют отбойные щитки в загрузочной воронке. Затем регулируют несущие и обратные роликоопоры, а также положение приводного и концевого барабанов в соответствии с направлением схода. Если натяжение недостаточное, его увеличивают. Если эти меры не помогают, проверяют прямолинейность ленты и осевых линий стыков и при необходимости выполняют повторную стыковку." }
+      },
+      {
+        "@type": "Question",
+        "name": "Как часто обслуживают ленточный конвейер?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Помимо ежедневного осмотра, текущее обслуживание обычно выполняют ежемесячно, а капитальный ремонт — каждые шесть–двенадцать месяцев, корректируя сроки под условия площадки и режим работы. Подшипники барабанов смазывают примерно два раза в месяц, масло в редукторе меняют каждые шесть месяцев, масло в гидромуфте пополняют ежеквартально, а затяжку винтов зажимных втулок проверяют после первых 500 часов, затем каждые 5 000 часов." }
+      }
+    ]
+  }
+  </script>
+
+  <div class="cta-box">
+    <h2>Нужен правильно смонтированный и настроенный ленточный конвейер?</h2>
+    <p>Пришлите спецификацию конвейера, компоновку, ширину ленты, производительность и условия площадки. Наша инженерная команда поставит ленточный конвейер, привод и натяжное устройство, роликоопоры, очистители, борта и устройства защиты вместе с документацией по монтажу и пусконаладке.</p>
+    <a href="/ru/contact.html" class="btn">Запросить предложение по конвейеру</a>
+  </div>
+
+  <div class="related-posts">
+    <h3>Читайте также</h3>
+    <div class="related-grid">
+      <a href="belt-conveyor-installation-guide.html" class="related-post"><h4>Руководство по монтажу ленточного конвейера</h4><span>Краткий обзор той же процедуры</span></a>
+      <a href="belt-conveyor-troubleshooting.html" class="related-post"><h4>Поиск и устранение неисправностей конвейера</h4><span>Сход ленты, проскальзывание, просыпание</span></a>
+      <a href="conveyor-type-comparison-guide.html" class="related-post"><h4>Сравнение типов конвейеров</h4><span>Ленточный, цепной, шнековый, элеватор</span></a>
+      <a href="bulk-material-handling-equipment-selection-guide.html" class="related-post"><h4>Выбор оборудования для сыпучих материалов</h4><span>Подбор по свойствам материала</span></a>
+    </div>
+  </div>
+</article>
+
+<footer class="site-footer">
+  <div class="container">
+    <img src="../../images/logo-160.png" alt="Тяньи Машинери" class="footer-logo">
+    <p>&copy; 2026 Хубэй Тяньи Машинери. Акции: 832654 | <a href="mailto:kim@tianyi-machinery.com">kim@tianyi-machinery.com</a></p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.nav>li>a').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    if (window.innerWidth <= 900 && this.parentElement.querySelector('.dropdown-menu')) {
+      e.preventDefault();
+      this.parentElement.classList.toggle('open-sub');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
