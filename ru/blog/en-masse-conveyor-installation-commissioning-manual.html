@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico">
+<link rel="icon" type="image/png" href="/images/logo-200.png">
+<title>Монтаж и пусконаладка скребкового конвейера (en-masse): допуски, обкатка и обслуживание</title>
+<meta name="description" content="Заводское руководство по монтажу и пусконаладке скребкового конвейера типа en-masse (с погружёнными скребками): допуски осевой линии и опор, сборка и прямолинейность корпуса, направление и натяжение скребковой цепи, установка загрузки и привода, обкатка без нагрузки и под нагрузкой, смазка и поиск неисправностей.">
+<meta name="keywords" content="монтаж скребкового конвейера, пусконаладка скребкового конвейера, конвейер en-masse, конвейер с погружёнными скребками, руководство по монтажу конвейера, допуск прямолинейности корпуса, натяжение скребковой цепи, обкатка конвейера без нагрузки, нагрузочные испытания конвейера, обслуживание скребкового конвейера, поиск неисправностей конвейера, Тяньи Машинери">
+<link rel="canonical" href="https://www.tianyimachine.com/ru/blog/en-masse-conveyor-installation-commissioning-manual.html">
+<link rel="alternate" hreflang="ru" href="https://www.tianyimachine.com/ru/blog/en-masse-conveyor-installation-commissioning-manual.html">
+<link rel="alternate" hreflang="en" href="https://www.tianyimachine.com/blog/en-masse-conveyor-installation-commissioning-manual.html">
+<link rel="alternate" hreflang="x-default" href="https://www.tianyimachine.com/blog/en-masse-conveyor-installation-commissioning-manual.html">
+
+<meta property="og:title" content="Монтаж и пусконаладка скребкового конвейера en-masse — Тяньи Машинери">
+<meta property="og:description" content="Заводская процедура монтажа и пусконаладки скребкового конвейера с погружёнными скребками: порядок сборки, допуски осевой линии и корпуса, направление и натяжение цепи, установка загрузки и привода, обкатка без нагрузки и под нагрузкой, обслуживание после сдачи.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.tianyimachine.com/ru/blog/en-masse-conveyor-installation-commissioning-manual.html">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Монтаж и пусконаладка скребкового конвейера en-masse: заводская процедура",
+  "description": "Практическое руководство по монтажу и пусконаладке скребкового конвейера с погружёнными скребками: последовательность сборки, допуски осевой линии и опор, сборка и прямолинейность корпуса, направление и натяжение скребковой цепи, установка загрузки и привода, обкатка без нагрузки, нагрузочные испытания и обслуживание после сдачи.",
+  "image": "https://www.tianyimachine.com/images/blog/en-masse-conveyor-installation-commissioning-manual/main.jpg",
+  "datePublished": "2026-11-02",
+  "dateModified": "2026-11-02",
+  "author": { "@type": "Organization", "name": "Tianyi Machinery Engineering Team" },
+  "publisher": { "@type": "Organization", "name": "Hubei Tianyi Machinery Co., Ltd.", "logo": { "@type": "ImageObject", "url": "https://www.tianyimachine.com/images/logo-200.png" } },
+  "mainEntityOfPage": "https://www.tianyimachine.com/ru/blog/en-masse-conveyor-installation-commissioning-manual.html"
+}
+</script>
+
+<style>
+:root { --primary:#1a365d; --primary-light:#2c5282; --primary-dark:#0f2341; --accent:#dd6b20; --accent-hover:#c05621; --text:#1a202c; --text-muted:#4a5568; --text-light:#a0aec0; --bg:#ffffff; --bg-alt:#f7fafc; --border:#e2e8f0; --radius:8px; --shadow:0 4px 24px rgba(0,0,0,0.06); --transition:0.25s ease; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif; color:var(--text); background:var(--bg); line-height:1.7; font-size:15px; -webkit-font-smoothing:antialiased; }
+.container { max-width:1200px; margin:0 auto; padding:0 24px; }
+h1 { font-size:38px; font-weight:700; letter-spacing:-0.5px; }
+h2 { font-size:28px; font-weight:700; margin:40px 0 16px; }
+h3 { font-size:20px; font-weight:600; color:var(--primary); margin:24px 0 12px; }
+p { color:var(--text-muted); margin-bottom:16px; line-height:1.8; }
+
+.site-header { position:fixed; top:0; left:0; right:0; z-index:1000; background:rgba(255,255,255,0.96); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); }
+.header-inner { display:flex; align-items:center; justify-content:space-between; max-width:1200px; margin:0 auto; padding:14px 24px; }
+.logo { font-size:22px; font-weight:800; color:var(--primary); text-decoration:none; display:flex; align-items:center; gap:10px; }
+.logo span { font-size:11px; color:var(--text-light); display:block; font-weight:400; }
+.logo-img { height: 64px; width: auto; display: none; object-fit: contain; }
+.logo-img.loaded { display: block; }
+.logo-svg { display: block; }
+.logo-img.loaded ~ .logo-svg { display: none; }
+.logo-img.loaded ~ .logo-text { display: none; }
+.logo-text { display: flex; flex-direction: column; justify-content: center; line-height: 1.2; }
+.nav { display:flex; gap:0; list-style:none; }
+.nav>li { position:relative; }
+.nav>li>a { display:block; text-decoration:none; color:var(--text-muted); font-size:14px; font-weight:500; padding:20px 14px; border-bottom:2px solid transparent; transition:all var(--transition); white-space:nowrap; cursor:pointer; }
+.nav>li>a::after { content:''; display:inline-block; width:0; height:0; border-left:4px solid transparent; border-right:4px solid transparent; border-top:5px solid var(--text-muted); margin-left:6px; vertical-align:middle; transition:transform 0.2s ease; }
+.nav>li.no-sub>a::after { display:none; }
+.nav>li>a:hover { color:var(--primary); border-bottom-color:var(--accent); }
+.nav>li>a:hover::after { border-top-color:var(--primary); transform:rotate(180deg); }
+.dropdown-menu { position:absolute; top:100%; left:50%; transform:translateX(-50%) translateY(6px); min-width:200px; background:#fff; border:1px solid var(--border); border-radius:10px; box-shadow:0 10px 40px rgba(0,0,0,0.1); padding:8px 0; opacity:0; visibility:hidden; transition:all 0.2s ease; list-style:none; z-index:1001; }
+.nav>li:hover .dropdown-menu { opacity:1; visibility:visible; transform:translateX(-50%) translateY(0); }
+.dropdown-menu li a { display:block; padding:10px 20px; font-size:13px; color:var(--text-muted); text-decoration:none; white-space:nowrap; transition:all 0.15s ease; }
+.dropdown-menu li a:hover { background:var(--bg-alt); color:var(--primary); }
+.dropdown-menu li+li { border-top:1px solid var(--bg-alt); }
+.nav-toggle { display:none; background:none; border:none; font-size:24px; color:var(--primary); cursor:pointer; padding:4px; }
+.lang-switch { display:inline-flex; align-items:center; gap:4px; padding:8px 14px; border-radius:6px; background:var(--bg-alt); color:var(--primary); font-size:13px; font-weight:600; text-decoration:none; border:1px solid var(--border); }
+.lang-switch:hover { background:var(--primary); color:#fff; }
+
+.breadcrumb { padding:100px 0 18px; font-size:13px; color:var(--text-light); }
+.breadcrumb a { color:var(--accent); text-decoration:none; }
+
+.article-hero { background:linear-gradient(135deg,var(--primary-dark),var(--primary)); color:#fff; padding:140px 0 64px; }
+.article-hero .wrap { max-width:820px; margin:0 auto; }
+.article-hero .cat { display:inline-block; padding:5px 14px; border-radius:14px; background:rgba(255,255,255,0.15); font-size:12px; font-weight:600; margin-bottom:18px; letter-spacing:.5px; text-transform:uppercase; }
+.article-hero h1 { font-size:34px; line-height:1.28; margin-bottom:18px; }
+.article-meta { display:flex; gap:20px; flex-wrap:wrap; font-size:13px; color:rgba(255,255,255,0.78); }
+.article-meta span { display:inline-flex; align-items:center; gap:6px; }
+
+.article-body { max-width:820px; margin:0 auto; padding:48px 0 10px; }
+.article-body .lead { font-size:18px; color:var(--text); line-height:1.75; margin-bottom:26px; }
+.article-body h2 { font-size:26px; margin:44px 0 16px; padding-bottom:10px; border-bottom:3px solid var(--accent); display:inline-block; }
+.article-body h3 { font-size:20px; margin:30px 0 12px; }
+.article-body ul, .article-body ol { margin:0 0 20px 22px; color:var(--text-muted); }
+.article-body li { margin-bottom:10px; line-height:1.8; }
+.article-body strong { color:var(--text); }
+.article-body table { width:100%; border-collapse:collapse; margin:24px 0; font-size:14px; }
+.article-body th, .article-body td { border:1px solid var(--border); padding:12px 14px; text-align:left; }
+.article-body th { background:var(--bg-alt); font-weight:600; color:var(--primary); }
+.article-body td:first-child { font-weight:600; color:var(--primary); white-space:nowrap; }
+.callout { background:var(--bg-alt); border-left:4px solid var(--accent); padding:18px 22px; border-radius:0 10px 10px 0; margin:24px 0; }
+.callout strong { color:var(--primary); }
+.toc { background:var(--bg-alt); border:1px solid var(--border); border-radius:12px; padding:20px 24px; margin:28px 0; }
+.toc h4 { font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--text-light); margin-bottom:10px; }
+.toc a { display:block; color:var(--primary); text-decoration:none; padding:5px 0; font-size:14px; }
+.toc a:hover { color:var(--accent); }
+.figure { margin:28px 0; }
+.figure img { width:100%; border-radius:12px; border:1px solid var(--border); }
+.figure figcaption { font-size:13px; color:var(--text-light); text-align:center; margin-top:10px; }
+
+.cta-box { background:linear-gradient(135deg,var(--primary),var(--primary-light)); color:#fff; border-radius:14px; padding:40px; text-align:center; margin:46px 0; }
+.cta-box h2 { color:#fff; margin:0 0 12px; border:none; font-size:26px; }
+.cta-box p { color:rgba(255,255,255,0.85); margin-bottom:22px; }
+.cta-box .btn { background:#fff; color:var(--primary); }
+.btn { display:inline-flex; align-items:center; gap:8px; padding:14px 32px; border-radius:6px; font-size:15px; font-weight:600; text-decoration:none; cursor:pointer; border:none; transition:all var(--transition); }
+.btn-primary { background:var(--accent); color:#fff; }
+.btn-primary:hover { background:var(--accent-hover); transform:translateY(-1px); box-shadow:0 6px 20px rgba(221,107,32,0.25); }
+
+.related-posts { border-top:1px solid var(--border); margin-top:40px; padding-top:36px; }
+.related-posts h3 { margin-bottom:16px; }
+.related-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:18px; }
+.related-post { border:1px solid var(--border); border-radius:10px; padding:18px; text-decoration:none; display:block; transition:all .25s; background:#fff; }
+.related-post:hover { box-shadow:var(--shadow); transform:translateY(-2px); }
+.related-post h4 { color:var(--text); font-size:15px; margin-bottom:6px; }
+.related-post span { font-size:12px; color:var(--accent); font-weight:600; }
+
+.faq-list { margin:24px 0; }
+.faq-item { border:1px solid var(--border); border-radius:10px; padding:16px 20px; margin-bottom:12px; background:#fff; }
+.faq-item h4 { font-size:16px; color:var(--primary); margin-bottom:8px; }
+.faq-item p { margin:0; }
+
+.site-footer { background:var(--primary-dark); color:rgba(255,255,255,0.7); padding:32px 0; text-align:center; margin-top:80px; font-size:13px; }
+.site-footer a { color:rgba(255,255,255,0.8); text-decoration:none; }
+.footer-logo { height: 48px; width: auto; margin-bottom: 14px; object-fit: contain; }
+
+@media (max-width:768px) {
+  .article-hero h1 { font-size:26px; }
+  h1 { font-size:28px; }
+  .nav { display:none; }
+}
+@media (max-width:900px) {
+  .nav { display:none; flex-direction:column; position:absolute; top:100%; left:0; right:0; background:#fff; border-bottom:1px solid var(--border); box-shadow:0 8px 30px rgba(0,0,0,0.08); padding:0; }
+  .nav.open { display:flex; }
+  .nav>li>a { padding:14px 24px; border-bottom:1px solid var(--bg-alt); }
+  .dropdown-menu { position:static; transform:none; box-shadow:none; border:none; opacity:1; visibility:visible; display:none; padding-left:16px; background:var(--bg-alt); }
+  .nav>li:hover .dropdown-menu { display:none; }
+  .nav>li.open-sub .dropdown-menu { display:block; }
+  .nav-toggle { display:block; }
+}
+</style>
+
+<script>
+(function () {
+  var GA4_ID = "G-Z39HGKTTPV";
+  if (!GA4_ID) return;
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA4_ID;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", GA4_ID);
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Hubei Tianyi Machinery Co., Ltd.",
+  "legalName": "Hubei Tianyi Machinery Co., Ltd.",
+  "url": "https://www.tianyimachine.com/",
+  "logo": "https://www.tianyimachine.com/images/logo-200.png",
+  "description": "Professional manufacturer of bulk material handling equipment including belt conveyors, chain conveyors, bucket elevators, screw conveyors, apron conveyors and dust collectors.",
+  "foundingDate": "2007",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "No. 25, Wangcheng Road",
+    "addressLocality": "Yidu City, Yichang City",
+    "addressRegion": "Hubei Province",
+    "addressCountry": "CN"
+  },
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+86-13872451240",
+      "contactType": "sales",
+      "email": "kim@tianyi-machinery.com",
+      "availableLanguage": ["English", "Chinese"]
+    }
+  ],
+  "numberOfEmployees": "201-500"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://www.tianyimachine.com/ru/" },
+    { "@type": "ListItem", "position": 2, "name": "Блог", "item": "https://www.tianyimachine.com/ru/blog.html" },
+    { "@type": "ListItem", "position": 3, "name": "Монтаж и пусконаладка скребкового конвейера en-masse", "item": "https://www.tianyimachine.com/ru/blog/en-masse-conveyor-installation-commissioning-manual.html" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/ru/" class="logo">
+      <img src="../../images/logo-200.png" alt="Тяньи Машинери" class="logo-img" id="logoImg" onload="this.classList.add('loaded')" onerror="this.style.display='none';document.getElementById('logoSvg').style.display='block';">
+      <svg class="logo-svg" id="logoSvg" width="36" height="36" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="8" fill="#1a365d"/><path d="M8 20h24M20 8v24M12 14l16 12M12 26l16-12" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <span class="logo-text">Tianyi Machinery<span style="display:block;font-size:11px;font-weight:400;color:var(--text-light);">Stock: 832654</span></span>
+    </a>
+    <button class="nav-toggle" onclick="document.getElementById('mainNav').classList.toggle('open')">&#9776;</button>
+    <nav>
+      <ul class="nav" id="mainNav">
+        <li><a href="/ru/">О компании</a>
+          <ul class="dropdown-menu">
+            <li><a href="/ru/">Описание компании</a></li>
+            <li><a href="/ru/factory.html">Экскурсия по заводу</a></li>
+            <li><a href="/ru/certifications.html">Сертификаты и награды</a></li>
+          </ul>
+        </li>
+        <li><a href="/ru/#products">Продукция</a>
+          <ul class="dropdown-menu">
+            <li><a href="/ru/products/belt-conveyor.html">Ленточный конвейер</a></li>
+            <li><a href="/ru/products/chain-conveyor.html">Цепной конвейер</a></li>
+            <li><a href="/ru/products/bucket-elevator.html">Ковшовый элеватор</a></li>
+            <li><a href="/ru/products/screw-conveyor.html">Шнековый конвейер</a></li>
+            <li><a href="/ru/products/apron-conveyor.html">Пластинчатый конвейер</a></li>
+            <li><a href="/ru/products/dust-collector.html">Пылеуловитель</a></li>
+            <li><a href="/ru/products/feeding-equipment.html">Питатели</a></li>
+            <li><a href="/ru/products/crushing-equipment.html">Дробильное оборудование</a></li>
+            <li><a href="/ru/products/screening-equipment.html">Грохоты</a></li>
+            <li><a href="/ru/products/valves.html">Затворы и клапаны</a></li>
+            <li><a href="/ru/products/parts.html">Запасные части</a></li>
+          </ul>
+        </li>
+        <li><a href="/ru/projects.html">Проекты</a></li>
+        <li><a href="/ru/blog.html" style="color:var(--primary);border-bottom-color:var(--accent);">Блог</a>
+          <ul class="dropdown-menu">
+            <li><a href="/ru/blog.html" style="color:var(--accent);font-weight:600;">Все статьи</a></li>
+            <li><a href="/ru/blog.html#maintenance">Руководства по обслуживанию</a></li>
+            <li><a href="/ru/blog.html#news">Новости компании</a></li>
+            <li><a href="/ru/blog.html#insights">Отраслевые обзоры</a></li>
+          </ul>
+        </li>
+        <li class="no-sub"><a href="/ru/contact.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <a href="/blog/en-masse-conveyor-installation-commissioning-manual.html" class="lang-switch" title="Switch to English">EN</a>
+  </div>
+</header>
+
+<div class="breadcrumb" style="max-width:820px;margin:0 auto;">
+  <div class="container" style="padding:0 24px;">
+    <a href="/ru/">Главная</a> <span>&rsaquo;</span>
+    <a href="/ru/blog.html">Блог</a> <span>&rsaquo;</span>
+    <strong>Монтаж и пусконаладка скребкового конвейера en-masse</strong>
+  </div>
+</div>
+
+<section class="article-hero">
+  <div class="wrap container" style="padding:0 24px;">
+    <span class="cat">Техническое руководство</span>
+    <h1>Монтаж и пусконаладка скребкового конвейера en-masse: заводская процедура шаг за шагом</h1>
+    <div class="article-meta">
+      <span>&#128197; 2 ноября 2026</span>
+      <span>&#8986; 20 мин чтения</span>
+      <span>&#9998; Инженерная команда Тяньи</span>
+    </div>
+  </div>
+</section>
+
+<article class="article-body container">
+  <p class="lead">Скребковый конвейер типа en-masse (с погружёнными скребками) не несёт материал на ленте — он протаскивает сплошную «пробку» материала через закрытый стальной корпус скребками, закреплёнными на цепи. Именно это отличие определяет всю технологию монтажа. Здесь нет ленты, которую нужно центровать, но есть цепь, которая должна идти в правильном направлении внутри корпуса, выдержанного по прямолинейности с точностью до нескольких миллиметров, с боковыми зазорами, исключающими трение скребков, и натяжением, удерживающим цепь на направляющих. Это руководство — полевая процедура монтажа и пусконаладки, которую применяют наши сервисные инженеры; оно составлено по заводской инструкции Тяньи по скребковым конвейерам. В нём: подготовка, последовательность монтажа, допуски осевой линии и опор, сборка и прямолинейность корпуса, монтаж и натяжение скребковой цепи, установка загрузки и привода, обкатка без нагрузки и под нагрузкой, а также режим обслуживания после сдачи. О самом оборудовании — на странице <a href="../products/chain-conveyor.html">цепного конвейера en-masse</a>.</p>
+
+  <div class="toc">
+    <h4>Содержание статьи</h4>
+    <a href="#why">1. Чем монтаж конвейера en-masse отличается от ленточного</a>
+    <a href="#prepare">2. Перед монтажом: упаковочный лист, чертёж, фундамент и бригада</a>
+    <a href="#sequence">3. Последовательность монтажа: от осевой линии до электропроводки</a>
+    <a href="#supports">4. Допуски осевой линии и опор</a>
+    <a href="#casing">5. Сборка корпуса и прямолинейность</a>
+    <a href="#chain">6. Монтаж скребковой цепи: направление, зазоры и натяжение</a>
+    <a href="#inlet">7. Загрузочный патрубок, крышки и привод</a>
+    <a href="#safety">8. Защитные устройства, водяная рубашка и электропроводка</a>
+    <a href="#commissioning">9. Пусконаладка: обкатка без нагрузки и под нагрузкой</a>
+    <a href="#maintenance">10. Эксплуатация, смазка, поиск неисправностей и быстроизнашивающиеся детали</a>
+    <a href="#faq">Частые вопросы</a>
+  </div>
+
+  <h2 id="why">1. Чем Монтаж Конвейера En-Masse Отличается От Ленточного</h2>
+  <p>У ленточного конвейера лента одновременно является несущей поверхностью и тяговым элементом, и основные усилия при монтаже направлены на то, чтобы удержать её по центру. У конвейера en-masse несущей поверхностью служит корпус, а тяговым элементом — цепь. Материал не лежит на движущейся ленте: он проталкивается и протаскивается сплошной пробкой между скребками. Поэтому зазоры вокруг цепи, прямолинейность корпуса и соосность головной и хвостовой звёздочек определяют, будет ли машина годами работать тихо или износится за несколько месяцев.</p>
+  <p>Неисправности, которые проявляются в первые недели, как правило, связаны с монтажом:</p>
+  <ul>
+    <li><strong>Цепь трётся или заклинивает:</strong> секции корпуса собраны не по порядку, фланцы смещены, корпус не выдержан по прямолинейности.</li>
+    <li><strong>Цепь «всползает» или сходит с головной звёздочки:</strong> цепь установлена не в ту сторону или недостаточно натянута.</li>
+    <li><strong>Скребки погнуты или сломаны:</strong> фланец выступает внутрь тракта или в корпус попадает твёрдый посторонний предмет.</li>
+    <li><strong>Повышенный шум:</strong> ослабленные пальцы цепи, изношенный шарнир или мусор, оставленный внутри корпуса при сдаче.</li>
+    <li><strong>Ускоренный износ цепи и звёздочек:</strong> головная и хвостовая звёздочки не соосны, валы не параллельны.</li>
+  </ul>
+  <div class="callout"><strong>Конвейер en-masse — это точная посадка, а не стальной ящик.</strong> Корпус должен быть прямым, фланцы — заподлицо, цепь — свободной и правильно ориентированной, а натяжное устройство должно сохранять не менее половины хода. Проверяйте это до первого пуска: исправлять после — значит вскрывать машину.</div>
+
+  <div class="figure">
+    <picture>
+      <source srcset="../../images/blog/en-masse-conveyor-installation-commissioning-manual/main.webp" type="image/webp">
+      <img src="../../images/blog/en-masse-conveyor-installation-commissioning-manual/main.jpg" alt="Два длинных скребковых конвейера en-masse, установленных параллельно в промышленном цехе, с болтовыми секциями корпуса, смотровыми крышками и разгрузочными окнами вдоль прохода" onerror="this.parentElement.innerHTML='<div style=\'aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1a365d,#2c5282);color:#fff;font-weight:700;border-radius:12px;\'>Линия конвейеров en-masse</div>'">
+    </picture>
+    <figcaption>Рис. 1. Пара скребковых конвейеров en-masse по всей длине технологического цеха. Болтовые секции корпуса, смотровые крышки и разгрузочные окна входят в герметичный тракт, поэтому соосность фланцев и состояние прокладок так же важны, как и сама цепь.</figcaption>
+  </div>
+
+  <h2 id="prepare">2. Перед Монтажом: Упаковочный Лист, Чертёж, Фундамент и Бригада</h2>
+  <p>Большая часть переделок начинается ещё до того, как затянут первый болт. В инструкции этап подготовки описан подробно, потому что конвейер en-masse нельзя потом «выправить» регулировкой роликоопоры — ошибка заложена в корпусе.</p>
+  <ul>
+    <li><strong>Распакуйте и сверьте с упаковочным листом.</strong> Пересчитайте все детали, рассортируйте их и проверьте на повреждения при транспортировке. До начала монтажа определите головную и хвостовую секции, промежуточные и переходные секции, привод, цепь, крышки и комплектующие.</li>
+    <li><strong>Измерьте фундамент и опорные конструкции.</strong> Сравните фактические размеры и отметки с монтажным чертежом. Все расхождения устраните до установки оборудования, а не после того, как оно приварено.</li>
+    <li><strong>Убедитесь, что фундамент выдержан.</strong> Бетонный фундамент должен быть залит не менее чем за <strong>20 дней</strong> до начала монтажа. Он должен надёжно воспринимать нагрузку, не проседать и не деформироваться из-за слишком малой площади опирания, а также обеспечивать достаточную устойчивость машины при работе.</li>
+    <li><strong>Подготовьте инструмент и материалы.</strong> Гаечные ключи, сварочный аппарат, газовую резку, стальной канат, тонкую проволоку для осевой линии, уровни, прокладки и уплотнения.</li>
+    <li><strong>Соберите бригаду нужных специальностей.</strong> Для монтажа нужны слесари, сварщики, такелажники и электрики. Работа с цепью и установка секций корпуса — это такелажные операции, а не импровизированный подъём вручную.</li>
+  </ul>
+  <div class="callout"><strong>Не начинайте монтаж, пока фундамент не принят, а осевая линия не размечена.</strong> Корпус, собранный от неверной осевой линии, нельзя исправить регулировкой цепи — всю линию придётся переставлять.</div>
+
+  <h2 id="sequence">3. Последовательность Монтажа: От Осевой Линии До Электропроводки</h2>
+  <p>Порядок в инструкции выбран не случайно. Каждый шаг предполагает, что предыдущий выполнен и проверен; нарушение порядка приводит к тому, что корпус оказывается под напряжением, а цепь — перекошенной.</p>
+  <ol>
+    <li><strong>Разметьте осевые линии на фундаменте.</strong> Продольную осевую линию выносят от технологической базы цеха и от соседнего оборудования; поперечную — так же.</li>
+    <li><strong>Проверьте закладные фундамента.</strong> Сверьте анкерные плиты, стаканы и отметки с фундаментным чертежом и исправьте всё, что стоит не на месте.</li>
+    <li><strong>Установите опоры.</strong> Сначала головную, затем промежуточные — по монтажному чертежу. Перед установкой измерьте каждую закладную деталь: и строительные работы, и изготовление опор имеют допуски.</li>
+    <li><strong>Соберите корпус.</strong> Головная, переходная, промежуточные и хвостовая секции — в порядке номеров, нанесённых на каждой секции. Фланцы сначала стягивают болтами неплотно, с установленными прокладками, чтобы линию можно было регулировать.</li>
+    <li><strong>Установите скребковую цепь.</strong> Сначала нижнюю ветвь, затем верхнюю, с правильной ориентацией относительно вращения головной звёздочки.</li>
+    <li><strong>Установите загрузочный патрубок и крышки.</strong> Патрубок обычно вырезают и приваривают на месте; каждая крышка должна иметь прокладку.</li>
+    <li><strong>Установите привод.</strong> Электродвигатель, редуктор и передачу — с центровкой по валу головной звёздочки.</li>
+    <li><strong>Установите защитные устройства.</strong> Ограждение цепи, датчик обрыва цепи и датчик завала (если предусмотрены), а для корпуса с водяной рубашкой — подводящие воду патрубки.</li>
+    <li><strong>Проложите электропроводку.</strong> От местного шкафа управления к каждому электроэлементу — строго по электрической схеме, с маркировкой и записью каждого кабеля.</li>
+    <li><strong>Очистите корпус.</strong> Удалите инструмент, сварочный шлак, мусор и воду перед пусконаладкой.</li>
+  </ol>
+
+  <h2 id="supports">4. Допуски Осевой Линии и Опор</h2>
+  <p>Опорная рама — база для всего, что стоит выше. Если опоры стоят не по линии, корпус тоже будет не по линии, и никакая регулировка цепи этого не исправит.</p>
+  <h3>4.1 Разметка осевых линий</h3>
+  <table>
+    <tr><th>Параметр</th><th>Допустимое отклонение</th></tr>
+    <tr><td>Продольная осевая линия конвейера</td><td>&plusmn;3 мм</td></tr>
+    <tr><td>Поперечная осевая линия конвейера</td><td>&plusmn;2 мм</td></tr>
+  </table>
+  <h3>4.2 Допуски при установке опор</h3>
+  <table>
+    <tr><th>Проверка</th><th>Допуск</th></tr>
+    <tr><td>Совпадение осевой линии опоры с осевой линией конвейера</td><td>&le; 3 мм</td></tr>
+    <tr><td>Прямолинейность осевой линии опор на любых 25 м</td><td>&le; 5 мм</td></tr>
+    <tr><td>Разность диагоналей поперечного сечения опоры в плоскости, перпендикулярной осевой линии</td><td>&le; 3/1000 средней длины</td></tr>
+    <tr><td>Вертикальность опоры относительно пола здания</td><td>&le; 2/1000 расстояния между опорами</td></tr>
+    <tr><td>Погрешность шага опор</td><td>&le; 1,5 мм</td></tr>
+    <tr><td>Разность высот соседних опор</td><td>&le; 2/1000 расстояния между опорами</td></tr>
+    <tr><td>Смещение влево-вправо и по высоте в стыке опор</td><td>&le; 1 мм</td></tr>
+  </table>
+  <p>После проверки и приёмки опор подкрасьте повреждённые места. Тип и цвет краски должны соответствовать исходным деталям.</p>
+  <div class="callout"><strong>Измеряйте каждую закладную деталь, а не выборочно.</strong> Строительные и производственные допуски суммируются. Если нога опоры короче, нарастите закладную деталь, а не тяните раму силой — иначе в линию корпуса будет заложен постоянный изгиб.</div>
+
+  <h2 id="casing">5. Сборка Корпуса и Прямолинейность</h2>
+  <p>Корпус — сердце конвейера en-masse. Он направляет цепь, удерживает материал и несёт скребки. Каждая секция выходит с завода с порядковым номером; секции должны собираться в этом порядке и в этом направлении. Менять секции местами и разворачивать их нельзя.</p>
+  <h3>5.1 Сборка секций</h3>
+  <ul>
+    <li>Уложите прокладку между каждой парой фланцев, сведите секции и поставьте болты <strong>только от руки</strong>. Линия должна сохранять возможность регулировки.</li>
+    <li>Снимите крышки и натяните <strong>стальную проволоку диаметром 1 мм</strong> вдоль осевых линий головной и хвостовой звёздочек на регулируемой высоте. Эта проволока — осевая линия машины; она должна совпадать с размеченной продольной осевой линией.</li>
+    <li>По проволоке проверьте центровку направляющих в каждой секции корпуса и смещайте секции, пока не будут выдержаны допуски ниже.</li>
+  </ul>
+  <h3>5.2 Допуск симметричности корпуса</h3>
+  <p>Симметричность боковых стенок головной, хвостовой и промежуточных секций относительно продольной осевой плоскости конвейера должна соответствовать значениям в таблице.</p>
+  <table>
+    <tr><th>Общая длина конвейера, м</th><th>Горизонтальный корпус, плоский контур, мм</th><th>Вертикальный, Z-образный, вертикальный контур, мм</th></tr>
+    <tr><td>&le; 10</td><td>8</td><td>4</td></tr>
+    <tr><td>&gt; 10 до 30</td><td>10</td><td>6</td></tr>
+    <tr><td>&gt; 30 до 50</td><td>12</td><td>8</td></tr>
+    <tr><td>&gt; 50</td><td>14</td><td>10</td></tr>
+  </table>
+  <h3>5.3 Фланцевые стыки</h3>
+  <ul>
+    <li>Внутренний стык соседних фланцев корпуса должен быть ровным, плотным, с <strong>смещением не более 2 мм</strong>. Внутренняя стенка и направляющие не должны иметь уступов вверх, вниз, влево или вправо.</li>
+    <li>Корпусу разрешено стоять немного <strong>ниже по направлению движения цепи</strong> — последующая секция ниже предыдущей, — чтобы скребок не зацепился за кромку. Выше — нельзя.</li>
+    <li>Головная и хвостовая звёздочки должны быть отцентрованы в корпусе, а их валы — параллельны, иначе цепь уйдёт в сторону.</li>
+  </ul>
+  <h3>5.4 Сварка и окончательная затяжка</h3>
+  <p>После выверки корпуса по проволоке сначала надёжно приварите головную секцию к головной опоре. Головной корпус воспринимает наибольшую нагрузку в машине и не должен смещаться или ослабевать при работе. Затем затяните болты фланцев между переходной, промежуточными и хвостовой секциями и приварите или прижмите эти секции к промежуточным опорам. В процессе вся линия не должна качаться влево-вправо. Проволоку снимают только после полного закрепления линии.</p>
+  <h3>5.5 Общая прямолинейность</h3>
+  <table>
+    <tr><th>Общая длина конвейера</th><th>Допустимая общая прямолинейность</th></tr>
+    <tr><td>&le; 30 м</td><td>5 мм</td></tr>
+    <tr><td>&gt; 30 м</td><td>8 мм</td></tr>
+  </table>
+  <p>Прямолинейность измеряют так: находят симметричные центральные точки A у головной и B у хвостовой части, натягивают тонкую проволоку L1 вдоль одной стороны конвейера (с возможностью вертикального перемещения) и устанавливают её на расстоянии S от линии A&ndash;B, где <strong>S = половина ширины корпуса + 80 мм</strong>. Измеряют максимальное и минимальное перпендикулярное расстояние от проволоки до наружной стенки корпуса. <strong>Прямолинейность = &Delta;max &minus; &Delta;min.</strong></p>
+  <p>Головная часть должна быть жёстко закреплена на фундаменте или опоре. Промежуточные и хвостовую секции обычно прижимают прижимами или приваривают к нижним опорам, чтобы линия не качалась при работе. Если конвейер транспортирует материал с температурой выше <strong>200 &deg;C</strong>, на загрузке устанавливают компенсатор, а хвостовую и промежуточные секции нельзя приваривать к опорам — они должны свободно удлиняться.</p>
+
+  <div class="figure">
+    <picture>
+      <source srcset="../../images/blog/en-masse-conveyor-installation-commissioning-manual/casing.webp" type="image/webp">
+      <img src="../../images/blog/en-masse-conveyor-installation-commissioning-manual/casing.jpg" alt="Крупный план болтовых секций корпуса скребкового конвейера en-masse с фланцами, смотровыми крышками и разгрузочными окнами; в пересыпных узлах виден материал" onerror="this.parentElement.innerHTML='<div style=\'aspect-ratio:9/16;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1a365d,#2c5282);color:#fff;font-weight:700;border-radius:12px;\'>Сборка корпуса</div>'">
+    </picture>
+    <figcaption>Рис. 2. Болтовые секции корпуса работающего конвейера en-masse. Каждый фланец имеет прокладку, внутренний стык должен быть заподлицо в пределах 2 мм, а смотровые крышки — герметичными: именно на ступенчатом фланце гнутся скребки и рвутся шарниры цепи.</figcaption>
+  </div>
+
+  <h2 id="chain">6. Монтаж Скребковой Цепи: Направление, Зазоры и Натяжение</h2>
+  <p>Скребковая цепь — самый ответственный элемент машины. Она должна свободно шарнириться, идти в правильном направлении и стоять на нужной высоте над днищем корпуса.</p>
+  <h3>6.1 Проверка цепи перед монтажом</h3>
+  <ul>
+    <li>Проверьте, что каждый шарнир между звеньями свободно проворачивается рукой.</li>
+    <li>Тугой шарнир разберите, удалите ржавчину и загрязнения или отшлифуйте наждачной бумагой до свободного хода.</li>
+    <li><strong>Никогда не наносите на цепь смазку или масло.</strong> Цепь работает в потоке материала; смазка притягивает мелкую фракцию и превращается в абразивную пасту.</li>
+  </ul>
+  <h3>6.2 Установка в правильном направлении</h3>
+  <p>До установки первого звена подтвердите направление движения. Цепь нельзя ставить наоборот. При вращении головной звёздочки по часовой стрелке (со стороны привода) <strong>нижняя ветвь</strong> обращена малым концом к голове, а большим — к хвосту; <strong>верхняя ветвь</strong> — наоборот: малым концом к хвосту, большим — к голове.</p>
+  <h3>6.3 Порядок монтажа</h3>
+  <ol>
+    <li>Сначала монтируют нижнюю ветвь. Электрическую таль устанавливают строго над головной звёздочкой и позади неё.</li>
+    <li>Стальной канат протягивают от днища хвостовой части к днищу головной и соединяют с талью.</li>
+    <li>В нижней части хвоста другой конец каната соединяют с первой группой цепи — обычно около <strong>10 звеньев</strong>.</li>
+    <li>Включают таль и втягивают первую группу в корпус. Присоединяют следующую группу, втягивают её и повторяют, пока нижняя ветвь не будет собрана.</li>
+    <li>Верхнюю ветвь монтируют так же, но в противоположном направлении. Когда канат выходит у головной части, нижняя ветвь собрана; повторяют операцию для верхней.</li>
+    <li>У головной части соединяют верхнюю и нижнюю ветви. У хвостовой — натягивают цепь, отрезают нужную длину и соединяют концы. Соединительное кольцо из <strong>листа 5 мм</strong> предпочтительнее тонкого штампованного.</li>
+  </ol>
+  <h3>6.4 Боковые зазоры</h3>
+  <table>
+    <tr><th>Ширина корпуса, мм</th><th>Минимальный боковой зазор между цепью и корпусом, мм</th></tr>
+    <tr><td>120</td><td>7,5</td></tr>
+    <tr><td>160</td><td>10</td></tr>
+    <tr><td>250</td><td>15</td></tr>
+    <tr><td>630</td><td>20</td></tr>
+  </table>
+  <p>Для промежуточных значений ширины корпуса минимальный зазор принимают по той же пропорции. Зазор проверяют, когда цепь лежит на направляющих, а не висит свободно.</p>
+  <h3>6.5 Натяжение</h3>
+  <p>После соединения цепи отрегулируйте натяжное устройство до нормальной слабины. По завершении регулировки <strong>неиспользованный ход натяжного устройства должен составлять не менее половины полного хода</strong>, чтобы был запас на удлинение цепи в процессе эксплуатации.</p>
+  <div class="callout"><strong>Две детали предотвращают серьёзные аварии.</strong> Во-первых, цепь нельзя ставить против направления вращения головной звёздочки. Во-вторых, до пуска каждая соединительная пружинная шайба должна быть полностью посажена, а стопорное кольцо пальца — приварено. Выпавший палец может уронить цепь в корпус и вызвать крупный отказ.</div>
+
+  <h2 id="inlet">7. Загрузочный Патрубок, Крышки и Привод</h2>
+  <h3>7.1 Загрузка и крышки</h3>
+  <p>Тяньи поставляет загрузочный патрубок отдельно: его вырезают и приваривают на месте, потому что точное положение зависит от присоединения к вышестоящему оборудованию. Порядок работ:</p>
+  <ol>
+    <li>Уложите крышку на корпус и притяните патрубок болтами к ответному фланцу вышестоящего оборудования.</li>
+    <li>Отметьте фактическое отверстие на крышке чертилкой, снимите патрубок и крышку, вырежьте отверстие и отшлифуйте кромки.</li>
+    <li>Установите крышку на место и закрепите, затем приварите патрубок к крышке.</li>
+    <li>Присоедините патрубок к вышестоящему фланцу через прокладку; если предусмотрен герметик, нанесите его с обеих сторон прокладки.</li>
+  </ol>
+  <p>Осевая линия патрубка должна совпадать с осевой линией ответного фланца с отклонением не более <strong>&plusmn;2 мм</strong>. Каждая крышка корпуса должна иметь прокладку: крышка без прокладки пылит и пропускает воду.</p>
+  <h3>7.2 Привод</h3>
+  <ul>
+    <li>Перед установкой электродвигатель должен проработать без нагрузки <strong>2 часа непрерывно</strong>; проверьте изменение тока и нагрев подшипников по паспорту двигателя.</li>
+    <li>Мотор-редуктор и передачу надёжно приварите к фундаментной площадке или головной секции, как указано в техническом соглашении и договоре.</li>
+    <li>Выходной вал редуктора должен быть <strong>параллелен валу головной звёздочки</strong>. При открытой цепной передаче центры большой и малой звёздочек должны лежать на одной прямой.</li>
+    <li>После выверки приварите привод к фундаменту или затяните анкерные болты, чтобы агрегат работал без вибрации.</li>
+  </ul>
+
+  <h2 id="safety">8. Защитные Устройства, Водяная Рубашка и Электропроводка</h2>
+  <ul>
+    <li><strong>Ограждение цепи.</strong> До пуска установите ограждение на цепную передачу.</li>
+    <li><strong>Датчики обрыва цепи и завала.</strong> Если они предусмотрены договором, установите и закрепите их в местах, указанных на монтажном чертеже.</li>
+    <li><strong>Корпус с водяной рубашкой.</strong> Подключите водяные патрубки к предусмотренным штуцерам рубашки и проверьте рубашку и соединения на герметичность.</li>
+    <li><strong>Электропроводка.</strong> Прокладывайте кабели от местного шкафа управления к каждому электроэлементу строго по электрической схеме. Пронумеруйте каждый кабель и запишите маркировку. Не угадывайте подключение по внешнему виду клеммы.</li>
+    <li><strong>Финальная очистка.</strong> Перед пусконаладкой удалите из корпуса весь монтажный мусор, сварочный шлак и воду. Забытый инструмент или обрезок заклинит цепь при первом пуске.</li>
+  </ul>
+
+  <h2 id="commissioning">9. Пусконаладка: Обкатка Без Нагрузки и Под Нагрузкой</h2>
+  <p>Пусконаладка выполняется в два этапа, и первый этап обязателен. Сначала машина работает вхолостую, регулируется, и только затем загружается — постепенно.</p>
+  <h3>9.1 Проверки перед первым пуском</h3>
+  <ul>
+    <li>Все подшипники, цепные передачи и редуктор заполнены смазкой требуемой марки.</li>
+    <li>Корпус чистый, без инструмента, материала и воды.</li>
+    <li>Слабина цепи примерно правильная. Проверните вручную муфту мотор-редуктора или крыльчатку вентилятора двигателя, пока нижняя ветвь не выпрямится, и посмотрите, как цепь сходит с головной звёздочки.</li>
+    <li>Все крышки установлены с прокладками, все ограждения на месте.</li>
+  </ul>
+  <h3>9.2 Обкатка без нагрузки</h3>
+  <p>В испытании должны участвовать не менее трёх человек: один у головной части, один у хвостовой и электрик.</p>
+  <ol>
+    <li><strong>Кратковременный пуск.</strong> Наблюдающий у головной части проверяет направление вращения головной звёздочки. Если оно неверное, электрик меняет фазы двигателя.</li>
+    <li><strong>Повторный пуск.</strong> Наблюдайте за сходом цепи с головной звёздочки. Если цепь «всползает» или образует дугу, подтяните хвостовое натяжное устройство, пока движение не станет правильным.</li>
+    <li><strong>Более длительный пуск.</strong> Наблюдающий у хвоста проверяет через крышку, не уходит ли цепь в сторону. При сходе регулируют винт натяжения с соответствующей стороны.</li>
+    <li><strong>Непрерывная обкатка вхолостую.</strong> Когда направление, натяжение и центровка верны, включают непрерывную обкатку. Наблюдающие не покидают посты; при любой аномалии немедленно останавливают машину.</li>
+  </ol>
+  <p>Умеренный шум скольжения — норма: цепь скользит по направляющим, и под нагрузкой шум обычно заметно снижается. Стук, скрежет и периодические зацепы — не норма, их нужно устранить до загрузки.</p>
+  <h3>9.3 Испытание под нагрузкой</h3>
+  <ul>
+    <li>Перед загрузкой машина должна отработать вхолостую <strong>2 часа</strong>.</li>
+    <li>Подавайте материал равномерно и увеличивайте расход постепенно. Нельзя заваливать корпус полной порцией сразу.</li>
+    <li>Проверьте, что материал соответствует требованиям конвейера — прежде всего по максимальному размеру куска и влажности. Если нет, скорректируйте материал до нагрузочного испытания.</li>
+    <li>Следите за разгрузкой. Если материал уходит не свободно, найдите и устраните причину, прежде чем увеличивать нагрузку.</li>
+    <li>Записывайте базовые параметры: напряжение, ток, мощность и производительность, сравнивайте с проектными значениями.</li>
+    <li>Испытание под нагрузкой длится <strong>8 часов</strong>, после чего машину останавливают. Перед остановкой прекращают подачу и дают корпусу полностью опорожниться.</li>
+    <li>По завершении закройте и закрепите все смотровые крышки.</li>
+  </ul>
+  <div class="callout"><strong>Загружайте постепенно и всё записывайте.</strong> Обкатка вхолостую и под нагрузкой — единственная возможность снять чистые базовые параметры. Фиксируйте напряжение, ток, мощность, производительность, температуру подшипников и шум на каждом этапе: именно эта база делает последующую неисправность очевидной.</div>
+
+  <h2 id="maintenance">10. Эксплуатация, Смазка, Поиск Неисправностей и Быстроизнашивающиеся Детали</h2>
+  <h3>10.1 Правила эксплуатации</h3>
+  <ul>
+    <li>После каждого пуска работайте вхолостую <strong>15 минут</strong>, прежде чем подавать материал.</li>
+    <li>Без необходимости не останавливайте машину под нагрузкой. В нормальном режиме сначала опорожните корпус, затем останавливайте.</li>
+    <li>На линии из нескольких конвейеров en-masse сначала запускайте <strong>последнюю</strong> машину и двигайтесь назад по потоку; останавливайте в обратном порядке.</li>
+    <li>Во время работы проверяйте цепь на повреждения и болты на ослабление — особенно крепления подшипниковых узлов и опор. Обнаруженное сразу ремонтируйте или заменяйте.</li>
+    <li>Не допускайте попадания в корпус металла и крупных кусков: они повреждают цепь и могут заклинить машину.</li>
+    <li>Обеспечивайте смазку всех подшипников и привода, но не допускайте попадания смазки внутрь корпуса.</li>
+  </ul>
+  <h3>10.2 График смазки</h3>
+  <table>
+    <tr><th>Точка</th><th>Смазочный материал</th><th>Периодичность</th><th>Способ</th></tr>
+    <tr><td>Подшипники всех вращающихся узлов</td><td>Водостойкая смазка</td><td>500 часов</td><td>Нанесение</td></tr>
+    <tr><td>Открытая цепная передача и звёздочки</td><td>Водостойкая смазка</td><td>1,5 месяца</td><td>Нанесение</td></tr>
+    <tr><td>Винт и гайка натяжного устройства</td><td>Водостойкая смазка</td><td>1,5 месяца</td><td>Нанесение</td></tr>
+    <tr><td>Направляющая натяжного устройства</td><td>Графитовая смазка</td><td>2 месяца</td><td>Нанесение</td></tr>
+    <tr><td>Редуктор</td><td>Масло индустриальное 40</td><td>4 месяца</td><td>Заливка</td></tr>
+  </table>
+  <h3>10.3 Поиск неисправностей</h3>
+  <table>
+    <tr><th>Симптом</th><th>Вероятная причина</th><th>Действие</th></tr>
+    <tr><td>Сход цепи в сторону</td><td>Некачественный монтаж; корпус не прямой; валы звёздочек перекошены; головная и хвостовая звёздочки не соосны; корпус деформирован; хвостовая звёздочка смещена после регулировки натяжения</td><td>Проверить качество монтажа; выправить корпус; заново отрегулировать хвостовую звёздочку</td></tr>
+    <tr><td>Обрыв цепи</td><td>Износ цепи; длительная перегрузка; твёрдый материал заклинил корпус</td><td>Заменить цепь; исключить длительную перегрузку; устранить завал и подавать материал равномерно</td></tr>
+    <tr><td>Скребок погнут или сломан</td><td>Корпус не прямой; ступенька во фланцевом стыке цепляет скребок</td><td>Проверить качество монтажа; разобрать и заново смонтировать повреждённые секции</td></tr>
+    <tr><td>Повышенный шум цепи</td><td>Твёрдый материал в корпусе; ослабленный или тугой шарнир цепи</td><td>Удалить посторонний предмет; заменить повреждённое звено</td></tr>
+    <tr><td>Плохое зацепление у головной звёздочки</td><td>Головная звёздочка перекошена, не параллельна базе или не отцентрована в корпусе; сильный износ цепи</td><td>Выровнять вал головной звёздочки; при износе заменить цепь</td></tr>
+  </table>
+  <h3>10.4 Основные быстроизнашивающиеся детали</h3>
+  <p>Держите на складе: большие и малые звёздочки; ступицу и зубья головной звёздочки; поддерживающие ролики и валы; пальцы цепи; однорядную скребковую цепь; цепь передачи (16A / 24A / 32A); подшипниковые узлы.</p>
+  <h3>10.5 Приёмка при сдаче</h3>
+  <p>В отчёте о монтаже и испытаниях должны быть зафиксированы как минимум: состояние фундамента и опор; прямолинейность корпуса; симметричность корпуса и соосность фланцев; соосность головной и хвостовой звёздочек; направление, зазоры и натяжение цепи; герметичность загрузки и крышек; центровка и направление вращения привода; защитные устройства; маркировка электрики; марка и количество смазки; результаты обкатки вхолостую и под нагрузкой. Критерии приёмки: нагрев подшипников не более <strong>40 &deg;C</strong> после двух часов работы вхолостую, отсутствие утечек и завалов под нагрузкой, шум не более <strong>85 дБ</strong> на расстоянии 1 м от машины.</p>
+
+  <section id="faq">
+    <h2>Частые Вопросы</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h4>Чем монтаж конвейера en-masse отличается от монтажа ленточного конвейера?</h4>
+        <p>Конвейер en-masse протаскивает материал через закрытый корпус скребками на цепи, поэтому центровать ленту не нужно. Вместо этого корпус должен быть прямым, фланцы — заподлицо, цепь — идти в правильном направлении с нормированным боковым зазором, а натяжное устройство — сохранять не менее половины хода. Критичны прямолинейность корпуса, смещение фланцев и соосность головной и хвостовой звёздочек.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Какая прямолинейность требуется для корпуса конвейера en-masse?</h4>
+        <p>Общая прямолинейность должна быть в пределах 5 мм для конвейера длиной до 30 м и 8 мм при длине свыше 30 м. Симметричность корпуса относительно продольной осевой плоскости — в пределах 8 мм для горизонтального конвейера до 10 м с ужесточением до 4 мм для вертикального, Z-образного или вертикального контура; при длине свыше 50 м значения возрастают до 14 и 10 мм. Фланцевые стыки должны быть заподлицо в пределах 2 мм.</p>
+      </div>
+      <div class="faq-item">
+        <h4>В каком направлении устанавливается скребковая цепь?</h4>
+        <p>Цепь должна двигаться в сторону вращения головной звёздочки. При вращении по часовой стрелке нижняя ветвь обращена малым концом к голове, а большим — к хвосту; верхняя ветвь — наоборот: малым концом к хвосту, большим — к голове. Установка цепи наоборот вызывает всползание, заклинивание и быстрый износ головной звёздочки.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Сколько времени конвейер en-masse должен работать вхолостую до загрузки?</h4>
+        <p>Не менее двух часов, при этом наблюдающие у головной и хвостовой частей проверяют направление вращения, натяжение и центровку цепи, а электрик обеспечивает кратковременные пуски. После обкатки вхолостую подавайте материал равномерно и постепенно, записывайте напряжение, ток, мощность и производительность и работайте под нагрузкой около восьми часов. Перед остановкой прекратите подачу и опорожните корпус.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Почему цепь уходит в сторону или рвётся?</h4>
+        <p>Сход цепи обычно вызван непрямым корпусом, несоосными или непараллельными головной и хвостовой звёздочками, деформацией корпуса или смещением хвостовой звёздочки после регулировки натяжения. Обрыв, как правило, следует за износом цепи, длительной перегрузкой или заклиниванием твёрдого постороннего предмета. Устраните монтажные причины, держите корпус прямым, контролируйте подачу и не допускайте попадания металла и крупных кусков.</p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Чем монтаж конвейера en-masse отличается от монтажа ленточного конвейера?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Конвейер en-masse протаскивает материал через закрытый корпус скребками на цепи, поэтому центровать ленту не нужно. Вместо этого корпус должен быть прямым, фланцы — заподлицо, цепь — идти в правильном направлении с нормированным боковым зазором, а натяжное устройство — сохранять не менее половины хода. Критичны прямолинейность корпуса, смещение фланцев и соосность головной и хвостовой звёздочек." }
+      },
+      {
+        "@type": "Question",
+        "name": "Какая прямолинейность требуется для корпуса конвейера en-masse?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Общая прямолинейность должна быть в пределах 5 мм для конвейера длиной до 30 м и 8 мм при длине свыше 30 м. Симметричность корпуса относительно продольной осевой плоскости — в пределах 8 мм для горизонтального конвейера до 10 м с ужесточением до 4 мм для вертикального, Z-образного или вертикального контура; при длине свыше 50 м значения возрастают до 14 и 10 мм. Фланцевые стыки должны быть заподлицо в пределах 2 мм." }
+      },
+      {
+        "@type": "Question",
+        "name": "В каком направлении устанавливается скребковая цепь?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Цепь должна двигаться в сторону вращения головной звёздочки. При вращении по часовой стрелке нижняя ветвь обращена малым концом к голове, а большим — к хвосту; верхняя ветвь — наоборот: малым концом к хвосту, большим — к голове. Установка цепи наоборот вызывает всползание, заклинивание и быстрый износ головной звёздочки." }
+      },
+      {
+        "@type": "Question",
+        "name": "Сколько времени конвейер en-masse должен работать вхолостую до загрузки?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Не менее двух часов, при этом наблюдающие у головной и хвостовой частей проверяют направление вращения, натяжение и центровку цепи, а электрик обеспечивает кратковременные пуски. После обкатки вхолостую подавайте материал равномерно и постепенно, записывайте напряжение, ток, мощность и производительность и работайте под нагрузкой около восьми часов. Перед остановкой прекратите подачу и опорожните корпус." }
+      },
+      {
+        "@type": "Question",
+        "name": "Почему цепь уходит в сторону или рвётся?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Сход цепи обычно вызван непрямым корпусом, несоосными или непараллельными головной и хвостовой звёздочками, деформацией корпуса или смещением хвостовой звёздочки после регулировки натяжения. Обрыв, как правило, следует за износом цепи, длительной перегрузкой или заклиниванием твёрдого постороннего предмета. Устраните монтажные причины, держите корпус прямым, контролируйте подачу и не допускайте попадания металла и крупных кусков." }
+      }
+    ]
+  }
+  </script>
+
+  <div class="cta-box">
+    <h2>Нужен монтаж и пусконаладка скребкового конвейера en-masse?</h2>
+    <p>Пришлите материал, производительность, компоновку, ширину корпуса, тип цепи и условия площадки. Наша инженерная команда поставит конвейер en-masse, привод и натяжное устройство, скребковую цепь, крышки, защитные устройства и документацию по монтажу и пусконаладке.</p>
+    <a href="/ru/contact.html" class="btn">Запросить предложение на конвейер en-masse</a>
+  </div>
+
+  <div class="related-posts">
+    <h3>Читайте также</h3>
+    <div class="related-grid">
+      <a href="belt-conveyor-installation-commissioning-manual.html" class="related-post"><h4>Монтаж и пусконаладка ленточного конвейера</h4><span>Та же процедура для ленточных конвейеров</span></a>
+      <a href="belt-conveyor-troubleshooting.html" class="related-post"><h4>Неисправности ленточного конвейера</h4><span>Сход ленты, пробуксовка и просыпание</span></a>
+      <a href="conveyor-type-comparison-guide.html" class="related-post"><h4>Сравнение типов конвейеров</h4><span>Ленточные, цепные, шнековые и нории</span></a>
+      <a href="bulk-material-handling-equipment-selection-guide.html" class="related-post"><h4>Руководство по выбору оборудования</h4><span>Выбор по свойствам материала</span></a>
+    </div>
+  </div>
+</article>
+
+<footer class="site-footer">
+  <div class="container">
+    <img src="../../images/logo-160.png" alt="Тяньи Машинери" class="footer-logo">
+    <p>&copy; 2026 Hubei Tianyi Machinery Co., Ltd. | Stock: 832654 | <a href="mailto:kim@tianyi-machinery.com">kim@tianyi-machinery.com</a></p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.nav>li>a').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    if (window.innerWidth <= 900 && this.parentElement.querySelector('.dropdown-menu')) {
+      e.preventDefault();
+      this.parentElement.classList.toggle('open-sub');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
