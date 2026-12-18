@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://www.tianyimachine.com/blog.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -225,6 +225,12 @@
   <url>
     <loc>https://www.tianyimachine.com/blog/tianyi-safety-emergency-drill.html</loc>
     <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tianyimachine.com/blog/sanfeng-baiguoyuan-wte-conveying-system.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
